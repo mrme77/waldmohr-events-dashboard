@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:13:26.383Z",
+  "generatedAt": "2026-11-29T14:16:59.904Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "usa-perspective-a-hero-s-name-lives-on-0",
+      "id": "usa-gov-gavin-newsom-took-on-homelessness-as-he-exits-california-s-c-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Perspective: A hero's name lives on",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
-      "publishedAt": "2026-11-28T13:00:00.000Z",
-      "lastChecked": "2026-11-28T14:13:25.854Z"
+      "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+      "publishedAt": "2026-11-29T12:00:00.000Z",
+      "lastChecked": "2026-11-29T14:16:59.526Z"
     },
     {
-      "id": "usa-explosion-at-a-school-in-eastern-afghanistan-kills-7-wounds-more-1",
+      "id": "usa-israel-s-netanyahu-and-eisenkot-met-to-discuss-forming-national--1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-      "publishedAt": "2026-11-28T11:32:37.000Z",
-      "lastChecked": "2026-11-28T14:13:25.854Z"
+      "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+      "publishedAt": "2026-11-29T11:46:08.000Z",
+      "lastChecked": "2026-11-29T14:16:59.526Z"
     },
     {
-      "id": "usa-new-wave-of-democratic-attorneys-general-may-reshape-the-justice-2",
+      "id": "usa-pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-foll-2",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "New wave of Democratic attorneys general may reshape the justice system",
-      "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
-      "publishedAt": "2026-11-28T10:00:00.000Z",
-      "lastChecked": "2026-11-28T14:13:25.854Z"
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "publishedAt": "2026-11-29T11:29:44.000Z",
+      "lastChecked": "2026-11-29T14:16:59.526Z"
     },
     {
-      "id": "stl-cleanup-efforts-underway-after-wentzville-ice-arena-collapse-3",
+      "id": "usa-5-ways-states-could-expand-voting-access-after-democrats-electio-3",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "5 ways states could expand voting access after Democrats' election gains",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+      "publishedAt": "2026-11-29T10:00:00.000Z",
+      "lastChecked": "2026-11-29T14:16:59.526Z"
+    },
+    {
+      "id": "usa-spaniards-vote-in-contentious-election-that-could-see-far-right--4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Spaniards vote in contentious election that could see far-right gains",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+      "publishedAt": "2026-11-29T09:38:16.000Z",
+      "lastChecked": "2026-11-29T14:16:59.526Z"
+    },
+    {
+      "id": "usa-beach-boys-co-founder-mike-love-dies-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Beach Boys co-founder Mike Love dies",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+      "publishedAt": "2026-11-29T06:29:30.000Z",
+      "lastChecked": "2026-11-29T14:16:59.526Z"
+    },
+    {
+      "id": "stl-st-louis-city-sc-falls-4-1-to-lafc-playoff-series-extends-to-thi-0",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Cleanup efforts underway after Wentzville Ice Arena collapse",
-      "url": "https://fox2now.com/news/missouri/cleanup-efforts-underway-after-wentzville-ice-arena-collapse/",
-      "publishedAt": "2026-11-28T00:44:55.000Z",
-      "lastChecked": "2026-11-28T14:13:26.377Z"
+      "title": "St. Louis CITY SC falls 4-1 to LAFC, playoff series extends to third match",
+      "url": "https://fox2now.com/sports/stl-city-sc/st-louis-city-sc-falls-4-1-to-lafc-playoff-series-extends-to-third-match/",
+      "publishedAt": "2026-11-29T03:52:08.000Z",
+      "lastChecked": "2026-11-29T14:16:59.899Z"
     },
     {
-      "id": "stl-world-bird-sanctuary-suffers-costly-snow-damage-4",
+      "id": "stl-oklahoma-rallies-from-a-20-0-first-half-deficit-to-beat-no-24-mi-4",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "World Bird Sanctuary suffers costly snow damage",
-      "url": "https://fox2now.com/news/missouri/world-bird-sanctuary-suffers-costly-snow-damage/",
-      "publishedAt": "2026-11-27T23:42:02.000Z",
-      "lastChecked": "2026-11-28T14:13:26.377Z"
+      "title": "Oklahoma rallies from a 20-0 first-half deficit to beat No. 24 Mizzou 34-31",
+      "url": "https://fox2now.com/sports/college/oklahoma-rallies-from-a-20-0-first-half-deficit-to-beat-no-24-mizzou-34-31/",
+      "publishedAt": "2026-11-29T01:29:04.000Z",
+      "lastChecked": "2026-11-29T14:16:59.899Z"
     },
     {
-      "id": "stl-ameren-makes-progress-on-restoring-power-in-st-louis-area-outage-0",
+      "id": "stl-st-charles-county-police-issue-endangered-silver-advisory-for-mi-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "St. Charles County police issue 'Endangered SILVER Advisory' for missing man",
+      "url": "https://fox2now.com/news/missouri/st-charles-county-police-issue-endangered-silver-advisory-for-missing-man/",
+      "publishedAt": "2026-11-29T00:14:50.000Z",
+      "lastChecked": "2026-11-29T14:16:59.899Z"
+    },
+    {
+      "id": "stl-two-kidnapped-over-drug-deal-dispute-in-st-louis-suspects-charge-3",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Two kidnapped over drug deal dispute in St. Louis, suspects charged",
+      "url": "https://fox2now.com/news/missouri/two-kidnapped-over-drug-deal-dispute-in-st-louis-suspects-charged/",
+      "publishedAt": "2026-11-28T22:46:21.000Z",
+      "lastChecked": "2026-11-29T14:16:59.899Z"
+    },
+    {
+      "id": "stl-cardinals-to-sign-free-agent-pitcher-griffin-canning-per-reports-5",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Cardinals to sign free-agent pitcher Griffin Canning, per reports",
+      "url": "https://fox2now.com/sports/st-louis-cardinals/cardinals-to-sign-free-agent-pitcher-griffin-canning-per-reports/",
+      "publishedAt": "2026-11-28T21:07:15.000Z",
+      "lastChecked": "2026-11-29T14:16:59.899Z"
+    },
+    {
+      "id": "stl-ameren-makes-progress-on-restoring-power-in-st-louis-area-outage-1",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
       "title": "Ameren makes progress on restoring power in St. Louis area; Outages remain",
       "url": "https://fox2now.com/news/missouri/ameren-makes-progress-on-restoring-power-in-st-louis-area-outages-remain/",
       "publishedAt": "2026-11-27T23:17:08.000Z",
-      "lastChecked": "2026-11-28T14:13:26.377Z"
-    },
-    {
-      "id": "usa-sudan-s-lost-generation-war-is-stealing-the-childhood-of-million-3",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Sudan's lost generation: War is stealing the childhood of millions",
-      "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-      "publishedAt": "2026-11-27T22:54:53.000Z",
-      "lastChecked": "2026-11-28T14:13:25.854Z"
-    },
-    {
-      "id": "stl-major-traffic-delays-at-west-county-mall-drivers-stuck-for-hours-1",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Major traffic delays at West County Mall, drivers stuck for hours",
-      "url": "https://fox2now.com/news/missouri/major-traffic-delays-at-west-county-mall-drivers-stuck-for-hours/",
-      "publishedAt": "2026-11-27T22:16:10.000Z",
-      "lastChecked": "2026-11-28T14:13:26.377Z"
-    },
-    {
-      "id": "stl-spoiled-food-from-a-st-louis-area-power-outage-you-could-seek-re-2",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Spoiled food from a St. Louis-area power outage? You could seek reimbursement",
-      "url": "https://fox2now.com/news/missouri/spoiled-food-from-a-st-louis-area-power-outage-you-could-seek-reimbursement/",
-      "publishedAt": "2026-11-27T19:02:12.000Z",
-      "lastChecked": "2026-11-28T14:13:26.377Z"
-    },
-    {
-      "id": "stl-hackers-break-into-us-air-force-cloud-computing-platform-report-5",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Hackers break into US Air Force cloud computing platform: Report",
-      "url": "https://fox2now.com/news/national/hackers-break-into-us-air-force-cloud-computing-platform-report/",
-      "publishedAt": "2026-11-27T17:24:13.000Z",
-      "lastChecked": "2026-11-28T14:13:26.377Z"
-    },
-    {
-      "id": "usa-thanksgiving-storm-batters-east-coast-and-black-friday-sales-to--4",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-      "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
-      "publishedAt": "2026-11-27T11:59:02.000Z",
-      "lastChecked": "2026-11-28T14:13:25.854Z"
-    },
-    {
-      "id": "usa-french-cinema-star-g-rard-depardieu-ordered-to-stand-trial-for-r-5",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-      "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-      "publishedAt": "2026-11-27T11:49:50.000Z",
-      "lastChecked": "2026-11-28T14:13:25.854Z"
+      "lastChecked": "2026-11-29T14:16:59.899Z"
     }
   ]
 }
