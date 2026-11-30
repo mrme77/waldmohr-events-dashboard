@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:16:59.904Z",
+  "generatedAt": "2026-11-30T16:57:04.353Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "usa-gov-gavin-newsom-took-on-homelessness-as-he-exits-california-s-c-0",
+      "id": "usa-prabowo-alleges-indonesia-s-former-police-chief-wanted-to-kill-h-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
-      "publishedAt": "2026-11-29T12:00:00.000Z",
-      "lastChecked": "2026-11-29T14:16:59.526Z"
+      "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+      "publishedAt": "2026-11-30T15:52:50.000Z",
+      "lastChecked": "2026-11-30T16:57:03.921Z"
     },
     {
-      "id": "usa-israel-s-netanyahu-and-eisenkot-met-to-discuss-forming-national--1",
+      "id": "stl-st-charles-police-stop-i-70-pursuit-with-spike-strips-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "St. Charles police stop I-70 pursuit with spike strips",
+      "url": "https://fox2now.com/news/missouri/st-charles-police-stop-i-70-pursuit-with-spike-strips/",
+      "publishedAt": "2026-11-30T14:31:48.000Z",
+      "lastChecked": "2026-11-30T16:57:04.347Z"
+    },
+    {
+      "id": "stl-fire-at-old-st-liborius-convent-in-north-st-louis-0",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Fire at old St. Liborius convent in north St. Louis",
+      "url": "https://fox2now.com/news/missouri/fire-at-old-st-liborius-convent-in-north-st-louis/",
+      "publishedAt": "2026-11-30T14:17:29.000Z",
+      "lastChecked": "2026-11-30T16:57:04.347Z"
+    },
+    {
+      "id": "stl-metrolink-launches-service-to-midamerica-st-louis-airport-3",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "MetroLink launches service to MidAmerica St. Louis Airport",
+      "url": "https://fox2now.com/news/illinois/metrolink-launches-service-to-midamerica-st-louis-airport/",
+      "publishedAt": "2026-11-30T13:59:14.000Z",
+      "lastChecked": "2026-11-30T16:57:04.347Z"
+    },
+    {
+      "id": "usa-the-supreme-court-case-that-could-change-america-s-gun-laws-1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-      "publishedAt": "2026-11-29T11:46:08.000Z",
-      "lastChecked": "2026-11-29T14:16:59.526Z"
+      "title": "The Supreme Court case that could change America's gun laws",
+      "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+      "publishedAt": "2026-11-30T13:38:52.000Z",
+      "lastChecked": "2026-11-30T16:57:03.921Z"
     },
     {
-      "id": "usa-pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-foll-2",
+      "id": "usa-unpacking-baaja-the-permitting-reform-bill-that-both-sides-say-w-2",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-      "publishedAt": "2026-11-29T11:29:44.000Z",
-      "lastChecked": "2026-11-29T14:16:59.526Z"
+      "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+      "publishedAt": "2026-11-30T12:29:59.000Z",
+      "lastChecked": "2026-11-30T16:57:03.921Z"
     },
     {
-      "id": "usa-5-ways-states-could-expand-voting-access-after-democrats-electio-3",
+      "id": "usa-spain-s-conservative-party-wins-election-and-congress-has-2-week-3",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "5 ways states could expand voting access after Democrats' election gains",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-      "publishedAt": "2026-11-29T10:00:00.000Z",
-      "lastChecked": "2026-11-29T14:16:59.526Z"
+      "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+      "publishedAt": "2026-11-30T12:20:11.000Z",
+      "lastChecked": "2026-11-30T16:57:03.921Z"
     },
     {
-      "id": "usa-spaniards-vote-in-contentious-election-that-could-see-far-right--4",
+      "id": "stl-st-louis-area-cities-begin-post-snowstorm-debris-cleanup-4",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "St. Louis area cities begin post-snowstorm debris cleanup",
+      "url": "https://fox2now.com/news/missouri/st-louis-area-cities-begin-post-snowstorm-debris-cleanup/",
+      "publishedAt": "2026-11-30T10:12:03.000Z",
+      "lastChecked": "2026-11-30T16:57:04.347Z"
+    },
+    {
+      "id": "usa-democrats-won-big-in-texas-could-they-loosen-the-state-s-strict--4",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Spaniards vote in contentious election that could see far-right gains",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-      "publishedAt": "2026-11-29T09:38:16.000Z",
-      "lastChecked": "2026-11-29T14:16:59.526Z"
+      "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "lastChecked": "2026-11-30T16:57:03.921Z"
     },
     {
-      "id": "usa-beach-boys-co-founder-mike-love-dies-5",
+      "id": "usa-a-simple-sleep-hack-could-improve-your-health-5",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Beach Boys co-founder Mike Love dies",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
-      "publishedAt": "2026-11-29T06:29:30.000Z",
-      "lastChecked": "2026-11-29T14:16:59.526Z"
+      "title": "A simple sleep hack could improve your health",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "lastChecked": "2026-11-30T16:57:03.921Z"
     },
     {
-      "id": "stl-st-louis-city-sc-falls-4-1-to-lafc-playoff-series-extends-to-thi-0",
+      "id": "stl-ameren-works-to-restore-power-for-customers-post-thanksgiving-sn-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "St. Louis CITY SC falls 4-1 to LAFC, playoff series extends to third match",
-      "url": "https://fox2now.com/sports/stl-city-sc/st-louis-city-sc-falls-4-1-to-lafc-playoff-series-extends-to-third-match/",
-      "publishedAt": "2026-11-29T03:52:08.000Z",
-      "lastChecked": "2026-11-29T14:16:59.899Z"
+      "title": "Ameren works to restore power for customers post-Thanksgiving snowstorm",
+      "url": "https://fox2now.com/news/missouri/ameren-works-to-restore-power-for-customers-post-thanksgiving-snowstorm/",
+      "publishedAt": "2026-11-30T03:19:14.000Z",
+      "lastChecked": "2026-11-30T16:57:04.347Z"
     },
     {
-      "id": "stl-oklahoma-rallies-from-a-20-0-first-half-deficit-to-beat-no-24-mi-4",
+      "id": "stl-how-highway-40-shutdown-changed-st-louis-travel-for-two-years-1",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Oklahoma rallies from a 20-0 first-half deficit to beat No. 24 Mizzou 34-31",
-      "url": "https://fox2now.com/sports/college/oklahoma-rallies-from-a-20-0-first-half-deficit-to-beat-no-24-mizzou-34-31/",
-      "publishedAt": "2026-11-29T01:29:04.000Z",
-      "lastChecked": "2026-11-29T14:16:59.899Z"
-    },
-    {
-      "id": "stl-st-charles-county-police-issue-endangered-silver-advisory-for-mi-2",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "St. Charles County police issue 'Endangered SILVER Advisory' for missing man",
-      "url": "https://fox2now.com/news/missouri/st-charles-county-police-issue-endangered-silver-advisory-for-missing-man/",
-      "publishedAt": "2026-11-29T00:14:50.000Z",
-      "lastChecked": "2026-11-29T14:16:59.899Z"
-    },
-    {
-      "id": "stl-two-kidnapped-over-drug-deal-dispute-in-st-louis-suspects-charge-3",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Two kidnapped over drug deal dispute in St. Louis, suspects charged",
-      "url": "https://fox2now.com/news/missouri/two-kidnapped-over-drug-deal-dispute-in-st-louis-suspects-charged/",
-      "publishedAt": "2026-11-28T22:46:21.000Z",
-      "lastChecked": "2026-11-29T14:16:59.899Z"
-    },
-    {
-      "id": "stl-cardinals-to-sign-free-agent-pitcher-griffin-canning-per-reports-5",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Cardinals to sign free-agent pitcher Griffin Canning, per reports",
-      "url": "https://fox2now.com/sports/st-louis-cardinals/cardinals-to-sign-free-agent-pitcher-griffin-canning-per-reports/",
-      "publishedAt": "2026-11-28T21:07:15.000Z",
-      "lastChecked": "2026-11-29T14:16:59.899Z"
-    },
-    {
-      "id": "stl-ameren-makes-progress-on-restoring-power-in-st-louis-area-outage-1",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Ameren makes progress on restoring power in St. Louis area; Outages remain",
-      "url": "https://fox2now.com/news/missouri/ameren-makes-progress-on-restoring-power-in-st-louis-area-outages-remain/",
-      "publishedAt": "2026-11-27T23:17:08.000Z",
-      "lastChecked": "2026-11-29T14:16:59.899Z"
+      "title": "How Highway 40 shutdown changed St. Louis travel for two years",
+      "url": "https://fox2now.com/interviews/how-highway-40-shutdown-changed-st-louis-travel-for-two-years/",
+      "publishedAt": "2026-11-30T02:03:13.000Z",
+      "lastChecked": "2026-11-30T16:57:04.347Z"
     }
   ]
 }
