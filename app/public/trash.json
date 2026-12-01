@@ -1,47 +1,9 @@
 {
-  "generatedAt": "2026-11-30T16:57:05.640Z",
+  "generatedAt": "2026-12-01T23:54:00.541Z",
   "source": "https://abfallwirtschaft.landkreis-kusel.de/",
   "events": [
     {
-      "id": "trash-2f4f3d027aa4f89331cf7ce42d622366",
-      "title": "Organic Waste (Bioabfall)",
-      "originalTitle": "Bioabfall ()",
-      "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
-      "date": "2026-11-30",
-      "time": null,
-      "venue": "Waldmohr",
-      "tags": [
-        "trash",
-        "bioabfall"
-      ],
-      "familyRelevance": "Put bins out the night before.",
-      "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-11-30",
-      "lastChecked": "2026-11-30",
-      "status": "upcoming",
-      "dateConfidence": "confirmed"
-    },
-    {
-      "id": "trash-7ea6017a53f1aa96f9f576f49c2fb68f",
-      "title": "General Waste (Restmüll)",
-      "originalTitle": "Restmüll ()",
-      "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
-      "date": "2026-11-30",
-      "time": null,
-      "venue": "Waldmohr",
-      "tags": [
-        "trash",
-        "restmuell"
-      ],
-      "familyRelevance": "Put bins out the night before.",
-      "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-11-30",
-      "lastChecked": "2026-11-30",
-      "status": "upcoming",
-      "dateConfidence": "confirmed"
-    },
-    {
-      "id": "trash-ee3ac8ffc450b12e400b3c4ea59a94ff",
+      "id": "trash-65b18a50760a2a3e3a86bc4588ceecc9",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -54,13 +16,13 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "postDate": "2026-12-01",
+      "lastChecked": "2026-12-01",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-97fb19f54eddfb1f93a3ffec654733e4",
+      "id": "trash-3ee9ad553cc6d67c62cafd070e9289ec",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -73,13 +35,13 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "postDate": "2026-12-01",
+      "lastChecked": "2026-12-01",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-8b960aa14465265424a9a2b5218bf3ed",
+      "id": "trash-fac2cf7b6bffffa60ce3844c91710756",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -92,13 +54,13 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "postDate": "2026-12-01",
+      "lastChecked": "2026-12-01",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-b8250a1c0abaddddc5deec744d4b53d5",
+      "id": "trash-58a33b00ebb0ad8e7cc1dfea9ea1e0a7",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -111,13 +73,13 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "postDate": "2026-12-01",
+      "lastChecked": "2026-12-01",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-0a383845ea80992799faaa64ebfba7df",
+      "id": "trash-d35c607997d96f9ddd6489587702fa4c",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -130,13 +92,13 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "postDate": "2026-12-01",
+      "lastChecked": "2026-12-01",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-a349ccbc16caa0c67b47b85ebe9c2aa1",
+      "id": "trash-ac3791cdfdc61408653df68b7ec1a061",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -149,13 +111,13 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "postDate": "2026-12-01",
+      "lastChecked": "2026-12-01",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-a9ee68a7ed5e643145cd9ef4fb57ddd5",
+      "id": "trash-6c614b06d32350364ddc583a614332f4",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -168,8 +130,8 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-11-30",
-      "lastChecked": "2026-11-30",
+      "postDate": "2026-12-01",
+      "lastChecked": "2026-12-01",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     }
