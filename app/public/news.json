@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:53:59.134Z",
+  "generatedAt": "2026-12-03T05:02:50.380Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "usa-supreme-court-justices-seem-split-over-fine-for-a-beer-carrying--0",
+      "id": "usa-trump-administration-proposes-new-school-lunch-rules-and-a-defin-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
-      "publishedAt": "2026-12-01T23:33:52.000Z",
-      "lastChecked": "2026-12-01T23:53:59.040Z"
+      "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+      "publishedAt": "2026-12-03T04:32:36.000Z",
+      "lastChecked": "2026-12-03T05:02:49.924Z"
     },
     {
-      "id": "stl-warren-buffett-berkshire-hathaway-s-oracle-of-omaha-and-billiona-1",
+      "id": "stl-m-an-b-rki-lead-st-louis-city-over-lafc-1-0-to-reach-western-con-4",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96",
-      "url": "https://fox2now.com/news/national/ap-us-news/ap-warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/",
-      "publishedAt": "2026-12-01T23:33:21.000Z",
-      "lastChecked": "2026-12-01T23:53:59.130Z"
+      "title": "Mățan, Bürki lead St. Louis City over LAFC 1-0 to reach Western Conference semifinals for 1st time",
+      "url": "https://fox2now.com/sports/stl-city-sc/matan-burki-lead-st-louis-city-over-lafc-1-0-to-reach-western-conference-semifinals-for-1st-time/",
+      "publishedAt": "2026-12-03T04:18:57.000Z",
+      "lastChecked": "2026-12-03T05:02:50.372Z"
     },
     {
-      "id": "usa-legendary-investor-warren-buffett-dies-1",
+      "id": "stl-man-on-life-support-after-city-justice-center-emergency-5",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Man on life support after City Justice Center emergency",
+      "url": "https://fox2now.com/news/missouri/man-on-life-support-after-city-justice-center-emergency/",
+      "publishedAt": "2026-12-03T03:18:53.000Z",
+      "lastChecked": "2026-12-03T05:02:50.372Z"
+    },
+    {
+      "id": "stl-mayor-says-st-louis-voters-can-decide-police-control-3",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Mayor says St. Louis voters can decide police control",
+      "url": "https://fox2now.com/news/missouri/mayor-says-st-louis-voters-can-decide-police-control/",
+      "publishedAt": "2026-12-03T03:12:45.000Z",
+      "lastChecked": "2026-12-03T05:02:50.372Z"
+    },
+    {
+      "id": "stl-even-the-kids-bedding-was-stolen-in-north-st-louis-daycare-break-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Even the kids' bedding was stolen in north St. Louis daycare break-in, owner says",
+      "url": "https://fox2now.com/news/missouri/even-the-kids-bedding-was-stolen-in-north-st-louis-daycare-break-in-owner-says/",
+      "publishedAt": "2026-12-03T00:01:48.000Z",
+      "lastChecked": "2026-12-03T05:02:50.372Z"
+    },
+    {
+      "id": "usa-in-supreme-court-gun-case-arguments-no-slam-dunk-for-either-side-1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Legendary investor Warren Buffett dies",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
-      "publishedAt": "2026-12-01T23:20:45.000Z",
-      "lastChecked": "2026-12-01T23:53:59.040Z"
+      "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+      "publishedAt": "2026-12-02T23:53:57.000Z",
+      "lastChecked": "2026-12-03T05:02:49.924Z"
     },
     {
-      "id": "usa-bill-allowing-epstein-survivors-to-sue-the-justice-department-pa-2",
+      "id": "stl-coach-abused-student-with-infant-daughter-in-car-prosecutors-say-0",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Coach abused student with infant daughter in car, prosecutors say at sentencing",
+      "url": "https://fox2now.com/news/missouri/coach-abused-student-with-infant-daughter-in-car-prosecutors-say-at-sentencing/",
+      "publishedAt": "2026-12-02T23:31:49.000Z",
+      "lastChecked": "2026-12-03T05:02:50.372Z"
+    },
+    {
+      "id": "usa-no-parent-should-have-to-fight-this-hard-says-nolan-wells-mother-2",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
-      "publishedAt": "2026-12-01T23:14:12.000Z",
-      "lastChecked": "2026-12-01T23:53:59.040Z"
+      "title": "'No parent should have to fight this hard' says Nolan Wells' mother",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
+      "publishedAt": "2026-12-02T22:32:14.000Z",
+      "lastChecked": "2026-12-03T05:02:49.924Z"
     },
     {
-      "id": "usa-house-sends-sweeping-permitting-bill-that-s-split-environmentali-3",
+      "id": "stl-woman-says-former-lover-tricked-her-into-home-stealing-scam-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Woman says former lover tricked her into home stealing scam",
+      "url": "https://fox2now.com/news/fox-files/woman-says-former-lover-tricked-her-into-home-stealing-scam/",
+      "publishedAt": "2026-12-02T22:11:10.000Z",
+      "lastChecked": "2026-12-03T05:02:50.372Z"
+    },
+    {
+      "id": "usa-second-epstein-transparency-bill-heads-to-trump-after-a-unanimou-3",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
-      "publishedAt": "2026-12-01T23:06:41.000Z",
-      "lastChecked": "2026-12-01T23:53:59.040Z"
+      "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+      "publishedAt": "2026-12-02T19:11:42.000Z",
+      "lastChecked": "2026-12-03T05:02:49.924Z"
     },
     {
-      "id": "stl-family-seeks-answers-after-police-shooting-attorney-says-man-was-0",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Family seeks answers after police shooting; Attorney says man was unarmed",
-      "url": "https://fox2now.com/news/missouri/family-seeks-answers-after-police-shooting-attorney-says-man-was-unarmed/",
-      "publishedAt": "2026-12-01T22:41:47.000Z",
-      "lastChecked": "2026-12-01T23:53:59.130Z"
-    },
-    {
-      "id": "stl-man-gets-12-years-for-trafficking-teenage-girl-who-was-a-ward-of-3",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Man gets 12 years for trafficking teenage girl who was a ward of the state",
-      "url": "https://fox2now.com/news/fox-files/man-gets-12-years-for-trafficking-teenage-girl-whos-ward-of-the-state/",
-      "publishedAt": "2026-12-01T22:00:59.000Z",
-      "lastChecked": "2026-12-01T23:53:59.130Z"
-    },
-    {
-      "id": "stl-gov-kehoe-calls-for-eliminating-missouri-s-sales-tax-on-grocerie-4",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Gov. Kehoe calls for eliminating Missouri's sales tax on groceries",
-      "url": "https://fox2now.com/news/missouri/gov-kehoe-calls-for-eliminating-missouris-sales-tax-on-groceries/",
-      "publishedAt": "2026-12-01T21:53:23.000Z",
-      "lastChecked": "2026-12-01T23:53:59.130Z"
-    },
-    {
-      "id": "stl-maryland-heights-man-gets-20-years-for-plot-to-kill-mother-for-1-2",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Maryland Heights man gets 20 years for plot to kill mother for $150,000 insurance payout",
-      "url": "https://fox2now.com/news/missouri/maryland-heights-man-gets-20-years-for-plot-to-kill-mother-for-150000-insurance-payout/",
-      "publishedAt": "2026-12-01T21:35:47.000Z",
-      "lastChecked": "2026-12-01T23:53:59.130Z"
-    },
-    {
-      "id": "usa-michael-caine-has-died-at-93-the-british-star-beguiled-audiences-4",
+      "id": "usa-the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-dip-4",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
-      "url": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
-      "publishedAt": "2026-12-01T19:23:43.000Z",
-      "lastChecked": "2026-12-01T23:53:59.040Z"
+      "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
+      "publishedAt": "2026-12-02T17:16:12.000Z",
+      "lastChecked": "2026-12-03T05:02:49.924Z"
     },
     {
-      "id": "stl-florissant-man-accused-of-attacking-victim-with-hammer-in-st-lou-5",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Florissant man accused of attacking victim with hammer in St. Louis County",
-      "url": "https://fox2now.com/news/missouri/florissant-man-accused-of-attacking-victim-with-hammer-in-st-louis-county/",
-      "publishedAt": "2026-12-01T18:55:25.000Z",
-      "lastChecked": "2026-12-01T23:53:59.130Z"
-    },
-    {
-      "id": "usa-why-scott-bessent-is-seen-as-a-transformational-treasury-secreta-5",
+      "id": "usa-photos-a-deluge-of-rain-triggers-flooding-and-mudslides-in-south-5",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
-      "publishedAt": "2026-12-01T18:10:24.000Z",
-      "lastChecked": "2026-12-01T23:53:59.040Z"
+      "title": "Photos: A deluge of rain triggers flooding and mudslides in Southern California",
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
+      "publishedAt": "2026-12-02T16:07:21.000Z",
+      "lastChecked": "2026-12-03T05:02:49.924Z"
     }
   ]
 }
