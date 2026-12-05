@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T05:58:08.609Z",
+  "generatedAt": "2026-12-05T14:23:45.257Z",
   "source": "https://abfallwirtschaft.landkreis-kusel.de/",
   "events": [
     {
-      "id": "trash-e150b285c8d0f892096aaa9d801be53a",
+      "id": "trash-37f67a1ecdf3cd2e08f42da874c357c8",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -16,13 +16,13 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-12-04",
-      "lastChecked": "2026-12-04",
+      "postDate": "2026-12-05",
+      "lastChecked": "2026-12-05",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-2c8931a02e3f744f4e97e96ac2981c55",
+      "id": "trash-261aebc2747552608cf41d569c88f3f6",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -35,13 +35,13 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-12-04",
-      "lastChecked": "2026-12-04",
+      "postDate": "2026-12-05",
+      "lastChecked": "2026-12-05",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-fa3fd64709864c9c10ae334a5659139a",
+      "id": "trash-41c0df20a1ef05a41af0e089ce27336c",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -54,13 +54,13 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-12-04",
-      "lastChecked": "2026-12-04",
+      "postDate": "2026-12-05",
+      "lastChecked": "2026-12-05",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-303a5e020bb8a7fd403a9aa7ae181845",
+      "id": "trash-e4024da3683b646e8fd46bf1391b9e88",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -73,13 +73,13 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-12-04",
-      "lastChecked": "2026-12-04",
+      "postDate": "2026-12-05",
+      "lastChecked": "2026-12-05",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-8e05affd5305db0e4402d6381f780446",
+      "id": "trash-305609e4670283f2e9f18d4fa635ff1c",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -92,13 +92,13 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-12-04",
-      "lastChecked": "2026-12-04",
+      "postDate": "2026-12-05",
+      "lastChecked": "2026-12-05",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-77e223479093932af9c9418375c7f000",
+      "id": "trash-6c8af60c131b92bd07762298883d021d",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -111,13 +111,13 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-12-04",
-      "lastChecked": "2026-12-04",
+      "postDate": "2026-12-05",
+      "lastChecked": "2026-12-05",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-b9c412e5d9be0bbc89858995f58b6859",
+      "id": "trash-fe11e51a3f1998855fabf02da3c32f42",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -130,8 +130,8 @@
       ],
       "familyRelevance": "Put bins out the night before.",
       "sourceUrl": "https://abfallwirtschaft.landkreis-kusel.de/",
-      "postDate": "2026-12-04",
-      "lastChecked": "2026-12-04",
+      "postDate": "2026-12-05",
+      "lastChecked": "2026-12-05",
       "status": "upcoming",
       "dateConfidence": "confirmed"
     }

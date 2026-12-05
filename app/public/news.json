@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:58:07.510Z",
+  "generatedAt": "2026-12-05T14:23:43.498Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "stl-five-beds-one-new-lifeline-metro-transit-partners-with-peter-038-4",
+      "id": "stl-heavy-rain-thunderstorms-expected-overnight-1",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Five beds, one new lifeline: Metro Transit partners with Peter &#038; Paul to shelter riders after final train",
-      "url": "https://fox2now.com/news/missouri/five-beds-one-new-lifeline-metro-transit-partners-with-peter-paul-to-shelter-riders-after-final-train/",
-      "publishedAt": "2026-12-04T03:18:01.000Z",
-      "lastChecked": "2026-12-04T05:58:07.501Z"
+      "title": "Heavy rain, thunderstorms expected overnight",
+      "url": "https://fox2now.com/news/weather/heavy-rain-thunderstorms-expected-overnight/",
+      "publishedAt": "2026-12-05T14:10:54.000Z",
+      "lastChecked": "2026-12-05T14:23:43.491Z"
     },
     {
-      "id": "stl-missouri-man-dies-of-alpha-gal-syndrome-after-eating-cheesesteak-1",
+      "id": "stl-even-without-a-livestream-military-execution-of-hasan-for-killin-4",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Missouri man dies of alpha-gal syndrome after eating cheesesteak",
-      "url": "https://fox2now.com/news/missouri/missouri-man-dies-of-alpha-gal-syndrome-after-eating-cheesesteak/",
-      "publishedAt": "2026-12-04T02:58:21.000Z",
-      "lastChecked": "2026-12-04T05:58:07.501Z"
+      "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
+      "url": "https://fox2now.com/news/national/ap-us-news/ap-even-without-a-livestream-military-execution-of-hasan-for-killing-13-people-is-a-media-event/",
+      "publishedAt": "2026-12-05T13:23:56.000Z",
+      "lastChecked": "2026-12-05T14:23:43.491Z"
     },
     {
-      "id": "stl-missouri-state-football-player-out-of-jail-after-ice-detention-q-0",
+      "id": "usa-florida-commissioner-george-kruse-on-how-property-tax-cuts-impac-0",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+      "publishedAt": "2026-12-05T12:39:58.000Z",
+      "lastChecked": "2026-12-05T14:23:43.004Z"
+    },
+    {
+      "id": "usa-a-zimbabwean-writer-won-a-prestigious-literary-award-then-came-t-1",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "lastChecked": "2026-12-05T14:23:43.004Z"
+    },
+    {
+      "id": "usa-pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-2",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "publishedAt": "2026-12-05T10:43:08.000Z",
+      "lastChecked": "2026-12-05T14:23:43.004Z"
+    },
+    {
+      "id": "usa-what-an-expert-in-good-neighboring-wishes-you-d-do-for-the-folks-3",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+      "publishedAt": "2026-12-05T10:02:00.000Z",
+      "lastChecked": "2026-12-05T14:23:43.004Z"
+    },
+    {
+      "id": "usa-for-some-patients-psychedelic-treatment-brings-new-troubles-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "For some patients, psychedelic treatment brings new troubles",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "lastChecked": "2026-12-05T14:23:43.004Z"
+    },
+    {
+      "id": "usa-the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually-ende-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+      "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "lastChecked": "2026-12-05T14:23:43.004Z"
+    },
+    {
+      "id": "stl-massive-fire-erupts-at-north-st-louis-warehouse-0",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Missouri State football player out of jail after ICE detention; questions remain",
-      "url": "https://fox2now.com/news/missouri/missouri-state-football-player-out-of-jail-after-ice-detention-questions-remain/",
-      "publishedAt": "2026-12-04T02:57:37.000Z",
-      "lastChecked": "2026-12-04T05:58:07.500Z"
+      "title": "Massive fire erupts at north St. Louis warehouse",
+      "url": "https://fox2now.com/news/missouri/crews-respond-to-massive-warehouse-fire-in-north-st-louis/",
+      "publishedAt": "2026-12-05T00:32:47.000Z",
+      "lastChecked": "2026-12-05T14:23:43.490Z"
     },
     {
-      "id": "stl-vehicle-burglary-leads-to-hours-long-standoff-3",
+      "id": "stl-man-sentenced-55-years-for-murder-of-estranged-wife-in-ballwin-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Vehicle burglary leads to hours-long standoff",
-      "url": "https://fox2now.com/news/missouri/vehicle-burglary-leads-to-hours-long-standoff/",
-      "publishedAt": "2026-12-04T01:23:55.000Z",
-      "lastChecked": "2026-12-04T05:58:07.501Z"
+      "title": "Man sentenced 55 years for murder of estranged wife in Ballwin",
+      "url": "https://fox2now.com/news/missouri/man-sentenced-55-years-for-murder-of-estranged-wife-in-ballwin/",
+      "publishedAt": "2026-12-04T22:08:33.000Z",
+      "lastChecked": "2026-12-05T14:23:43.491Z"
     },
     {
-      "id": "stl-affton-residents-along-one-particular-creek-claim-frequent-black-5",
+      "id": "stl-st-louis-county-police-officer-arrested-accused-of-offering-vict-3",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Affton residents along one particular creek claim frequent blackouts from trees",
-      "url": "https://fox2now.com/news/fox-files/affton-residents-along-one-particular-creek-claim-frequent-blackouts-from-trees/",
-      "publishedAt": "2026-12-03T23:01:08.000Z",
-      "lastChecked": "2026-12-04T05:58:07.501Z"
+      "title": "St. Louis County police officer arrested, accused of offering victim protection for sex",
+      "url": "https://fox2now.com/news/missouri/st-louis-county-police-officer-arrested-accused-of-offering-victim-protection-for-sex/",
+      "publishedAt": "2026-12-04T19:00:23.000Z",
+      "lastChecked": "2026-12-05T14:23:43.491Z"
     },
     {
-      "id": "stl-judge-rejects-sam-page-s-bid-to-dismiss-criminal-charges-clearin-2",
+      "id": "stl-list-see-what-s-happening-in-st-louis-this-weekend-2",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Judge rejects Sam Page's bid to dismiss criminal charges, clearing way for trial",
-      "url": "https://fox2now.com/news/missouri/judge-rejects-sam-pages-bid-to-dismiss-criminal-charges-clearing-way-for-trial/",
-      "publishedAt": "2026-12-03T22:01:07.000Z",
-      "lastChecked": "2026-12-04T05:58:07.501Z"
-    },
-    {
-      "id": "usa-supreme-court-rules-against-parent-challenging-state-vaccine-law-0",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
-      "publishedAt": "2026-12-03T21:55:01.000Z",
-      "lastChecked": "2026-12-04T05:58:07.434Z"
-    },
-    {
-      "id": "usa-what-we-learned-from-nvidia-ceo-jensen-huang-s-senate-testimony-1",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-      "publishedAt": "2026-12-03T19:17:02.000Z",
-      "lastChecked": "2026-12-04T05:58:07.434Z"
-    },
-    {
-      "id": "usa-under-scrutiny-smithsonian-announces-new-director-of-african-ame-2",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Under scrutiny, Smithsonian announces new director of African American museum",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
-      "publishedAt": "2026-12-03T17:48:17.000Z",
-      "lastChecked": "2026-12-04T05:58:07.434Z"
-    },
-    {
-      "id": "usa-greetings-from-bahrain-whose-ancient-fort-stands-as-empires-come-3",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-      "publishedAt": "2026-12-03T17:34:54.000Z",
-      "lastChecked": "2026-12-04T05:58:07.434Z"
-    },
-    {
-      "id": "usa-adrienne-kennedy-a-trailblazing-playwright-has-died-at-95-4",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Adrienne Kennedy, a trailblazing playwright, has died at 95",
-      "url": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
-      "publishedAt": "2026-12-03T16:20:55.000Z",
-      "lastChecked": "2026-12-04T05:58:07.434Z"
-    },
-    {
-      "id": "usa-there-s-a-better-way-to-facetime-with-your-grandkids-5",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "There's a better way to FaceTime with your grandkids",
-      "url": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
-      "publishedAt": "2026-12-03T15:28:16.000Z",
-      "lastChecked": "2026-12-04T05:58:07.434Z"
+      "title": "LIST: See what's happening in St. Louis this weekend",
+      "url": "https://fox2now.com/news/missouri/list-see-whats-happening-in-st-louis-this-weekend/",
+      "publishedAt": "2026-12-04T15:57:28.000Z",
+      "lastChecked": "2026-12-05T14:23:43.491Z"
     }
   ]
 }
