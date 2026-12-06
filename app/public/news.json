@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:23:43.498Z",
+  "generatedAt": "2026-12-06T14:26:16.994Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "stl-heavy-rain-thunderstorms-expected-overnight-1",
+      "id": "stl-senate-democratic-leader-chuck-schumer-won-t-run-in-2028-ending--0",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Heavy rain, thunderstorms expected overnight",
-      "url": "https://fox2now.com/news/weather/heavy-rain-thunderstorms-expected-overnight/",
-      "publishedAt": "2026-12-05T14:10:54.000Z",
-      "lastChecked": "2026-12-05T14:23:43.491Z"
+      "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
+      "url": "https://fox2now.com/news/politics/ap-politics/ap-sen-chuck-schumer-will-not-seek-reelection-in-2028-after-fending-off-a-bid-to-oust-him-as-the-senate-democratic-leader/",
+      "publishedAt": "2026-12-06T12:39:11.000Z",
+      "lastChecked": "2026-12-06T14:26:16.986Z"
     },
     {
-      "id": "stl-even-without-a-livestream-military-execution-of-hasan-for-killin-4",
+      "id": "usa-california-could-be-the-first-state-to-require-standards-for-pow-0",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "California could be the first state to require standards for powerful AI models",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+      "publishedAt": "2026-12-06T12:38:44.000Z",
+      "lastChecked": "2026-12-06T14:26:16.384Z"
+    },
+    {
+      "id": "usa-senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree-1",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+      "publishedAt": "2026-12-06T12:25:35.000Z",
+      "lastChecked": "2026-12-06T14:26:16.384Z"
+    },
+    {
+      "id": "usa-could-a-new-treatment-for-west-nile-and-dengue-come-from-iguanas-2",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "lastChecked": "2026-12-06T14:26:16.384Z"
+    },
+    {
+      "id": "usa-ex-isis-fighter-rebuilds-his-life-in-the-u-s-supporters-say-he-d-3",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+      "publishedAt": "2026-12-06T10:00:00.000Z",
+      "lastChecked": "2026-12-06T14:26:16.384Z"
+    },
+    {
+      "id": "usa-you-can-now-trade-stocks-almost-around-the-clock-5-days-a-week-n-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+      "publishedAt": "2026-12-06T10:00:00.000Z",
+      "lastChecked": "2026-12-06T14:26:16.384Z"
+    },
+    {
+      "id": "usa-fire-breaks-out-in-chinese-traffic-tunnel-killing-26-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+      "publishedAt": "2026-12-06T09:20:25.000Z",
+      "lastChecked": "2026-12-06T14:26:16.384Z"
+    },
+    {
+      "id": "stl-investigation-underway-after-massive-st-louis-warehouse-fire-2",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
-      "url": "https://fox2now.com/news/national/ap-us-news/ap-even-without-a-livestream-military-execution-of-hasan-for-killing-13-people-is-a-media-event/",
-      "publishedAt": "2026-12-05T13:23:56.000Z",
-      "lastChecked": "2026-12-05T14:23:43.491Z"
+      "title": "Investigation underway after massive St. Louis warehouse fire",
+      "url": "https://fox2now.com/news/missouri/investigation-underway-after-massive-st-louis-warehouse-fire/",
+      "publishedAt": "2026-12-06T05:27:40.000Z",
+      "lastChecked": "2026-12-06T14:26:16.986Z"
     },
     {
-      "id": "usa-florida-commissioner-george-kruse-on-how-property-tax-cuts-impac-0",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
-      "publishedAt": "2026-12-05T12:39:58.000Z",
-      "lastChecked": "2026-12-05T14:23:43.004Z"
-    },
-    {
-      "id": "usa-a-zimbabwean-writer-won-a-prestigious-literary-award-then-came-t-1",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "lastChecked": "2026-12-05T14:23:43.004Z"
-    },
-    {
-      "id": "usa-pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-2",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-      "publishedAt": "2026-12-05T10:43:08.000Z",
-      "lastChecked": "2026-12-05T14:23:43.004Z"
-    },
-    {
-      "id": "usa-what-an-expert-in-good-neighboring-wishes-you-d-do-for-the-folks-3",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "What an expert in good neighboring wishes you'd do for the folks next door",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
-      "publishedAt": "2026-12-05T10:02:00.000Z",
-      "lastChecked": "2026-12-05T14:23:43.004Z"
-    },
-    {
-      "id": "usa-for-some-patients-psychedelic-treatment-brings-new-troubles-4",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "For some patients, psychedelic treatment brings new troubles",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
-      "publishedAt": "2026-12-05T10:00:00.000Z",
-      "lastChecked": "2026-12-05T14:23:43.004Z"
-    },
-    {
-      "id": "usa-the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually-ende-5",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
-      "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
-      "publishedAt": "2026-12-05T10:00:00.000Z",
-      "lastChecked": "2026-12-05T14:23:43.004Z"
-    },
-    {
-      "id": "stl-massive-fire-erupts-at-north-st-louis-warehouse-0",
+      "id": "stl-domestic-violence-resources-available-during-the-holiday-season-4",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Massive fire erupts at north St. Louis warehouse",
-      "url": "https://fox2now.com/news/missouri/crews-respond-to-massive-warehouse-fire-in-north-st-louis/",
-      "publishedAt": "2026-12-05T00:32:47.000Z",
-      "lastChecked": "2026-12-05T14:23:43.490Z"
+      "title": "Domestic violence resources available during the holiday season",
+      "url": "https://fox2now.com/news/missouri/domestic-violence-resources-available-during-the-holiday-season/",
+      "publishedAt": "2026-12-06T05:12:45.000Z",
+      "lastChecked": "2026-12-06T14:26:16.986Z"
     },
     {
-      "id": "stl-man-sentenced-55-years-for-murder-of-estranged-wife-in-ballwin-5",
+      "id": "stl-man-shot-critically-injured-near-south-county-mall-1",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Man sentenced 55 years for murder of estranged wife in Ballwin",
-      "url": "https://fox2now.com/news/missouri/man-sentenced-55-years-for-murder-of-estranged-wife-in-ballwin/",
-      "publishedAt": "2026-12-04T22:08:33.000Z",
-      "lastChecked": "2026-12-05T14:23:43.491Z"
+      "title": "Man shot, critically injured near South County mall",
+      "url": "https://fox2now.com/news/missouri/person-shot-critically-injured-near-south-county-mall/",
+      "publishedAt": "2026-12-06T03:23:25.000Z",
+      "lastChecked": "2026-12-06T14:26:16.986Z"
     },
     {
-      "id": "stl-st-louis-county-police-officer-arrested-accused-of-offering-vict-3",
+      "id": "stl-washu-women-s-soccer-wins-third-straight-national-championship-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "St. Louis County police officer arrested, accused of offering victim protection for sex",
-      "url": "https://fox2now.com/news/missouri/st-louis-county-police-officer-arrested-accused-of-offering-victim-protection-for-sex/",
-      "publishedAt": "2026-12-04T19:00:23.000Z",
-      "lastChecked": "2026-12-05T14:23:43.491Z"
+      "title": "WashU women's soccer wins third straight national championship",
+      "url": "https://fox2now.com/sports/college/washu-womens-soccer-wins-third-straight-national-championship/",
+      "publishedAt": "2026-12-06T00:36:42.000Z",
+      "lastChecked": "2026-12-06T14:26:16.986Z"
     },
     {
-      "id": "stl-list-see-what-s-happening-in-st-louis-this-weekend-2",
+      "id": "stl-men-seeking-sex-robbed-at-gunpoint-at-st-louis-county-apartment--3",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "LIST: See what's happening in St. Louis this weekend",
-      "url": "https://fox2now.com/news/missouri/list-see-whats-happening-in-st-louis-this-weekend/",
-      "publishedAt": "2026-12-04T15:57:28.000Z",
-      "lastChecked": "2026-12-05T14:23:43.491Z"
+      "title": "Men seeking sex robbed at gunpoint at St. Louis County apartment; Trio charged",
+      "url": "https://fox2now.com/news/missouri/men-seeking-sex-robbed-at-gunpoint-at-st-louis-county-apartment-trio-charged/",
+      "publishedAt": "2026-12-05T21:21:19.000Z",
+      "lastChecked": "2026-12-06T14:26:16.986Z"
     }
   ]
 }
