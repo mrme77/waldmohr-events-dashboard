@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:26:16.994Z",
+  "generatedAt": "2026-12-07T17:01:42.189Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "stl-senate-democratic-leader-chuck-schumer-won-t-run-in-2028-ending--0",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
-      "url": "https://fox2now.com/news/politics/ap-politics/ap-sen-chuck-schumer-will-not-seek-reelection-in-2028-after-fending-off-a-bid-to-oust-him-as-the-senate-democratic-leader/",
-      "publishedAt": "2026-12-06T12:39:11.000Z",
-      "lastChecked": "2026-12-06T14:26:16.986Z"
-    },
-    {
-      "id": "usa-california-could-be-the-first-state-to-require-standards-for-pow-0",
+      "id": "usa-tesla-and-spacex-call-off-a-merger-at-least-for-now-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "California could be the first state to require standards for powerful AI models",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-      "publishedAt": "2026-12-06T12:38:44.000Z",
-      "lastChecked": "2026-12-06T14:26:16.384Z"
+      "title": "Tesla and SpaceX call off a merger — at least for now",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+      "publishedAt": "2026-12-07T15:38:23.000Z",
+      "lastChecked": "2026-12-07T17:01:41.827Z"
     },
     {
-      "id": "usa-senate-democratic-leader-chuck-schumer-says-he-will-not-seek-ree-1",
+      "id": "usa-as-germany-s-far-right-afd-prepares-to-govern-its-first-state-re-1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-      "publishedAt": "2026-12-06T12:25:35.000Z",
-      "lastChecked": "2026-12-06T14:26:16.384Z"
+      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+      "publishedAt": "2026-12-07T15:38:13.000Z",
+      "lastChecked": "2026-12-07T17:01:41.827Z"
     },
     {
-      "id": "usa-could-a-new-treatment-for-west-nile-and-dengue-come-from-iguanas-2",
+      "id": "stl-he-created-an-incredible-legacy-imo-s-pizza-co-founder-dies-at-9-0",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "'He created an incredible legacy': Imo's Pizza co-founder dies at 90",
+      "url": "https://fox2now.com/news/missouri/he-created-an-incredible-legacy-imos-pizza-co-founder-dies-at-90/",
+      "publishedAt": "2026-12-07T15:28:42.000Z",
+      "lastChecked": "2026-12-07T17:01:42.182Z"
+    },
+    {
+      "id": "usa-malaysia-deports-1-450-myanmar-nationals-including-children-desp-2",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
-      "publishedAt": "2026-12-06T12:00:00.000Z",
-      "lastChecked": "2026-12-06T14:26:16.384Z"
+      "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+      "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+      "publishedAt": "2026-12-07T13:51:42.000Z",
+      "lastChecked": "2026-12-07T17:01:41.827Z"
     },
     {
-      "id": "usa-ex-isis-fighter-rebuilds-his-life-in-the-u-s-supporters-say-he-d-3",
+      "id": "usa-gadi-eisenkot-set-to-become-israel-s-new-pm-and-chuck-schumer-wo-3",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
-      "publishedAt": "2026-12-06T10:00:00.000Z",
-      "lastChecked": "2026-12-06T14:26:16.384Z"
+      "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+      "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+      "publishedAt": "2026-12-07T12:09:08.000Z",
+      "lastChecked": "2026-12-07T17:01:41.827Z"
     },
     {
-      "id": "usa-you-can-now-trade-stocks-almost-around-the-clock-5-days-a-week-n-4",
+      "id": "stl-teenager-hit-killed-by-truck-on-i-270-in-south-st-louis-county-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Teenager hit, killed by truck on I-270 in south St. Louis County",
+      "url": "https://fox2now.com/news/missouri/teenager-struck-killed-on-i-270-in-south-st-louis-county/",
+      "publishedAt": "2026-12-07T12:04:15.000Z",
+      "lastChecked": "2026-12-07T17:01:42.182Z"
+    },
+    {
+      "id": "stl-high-pressure-brings-cold-air-to-st-louis-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "High pressure brings cold air to St. Louis",
+      "url": "https://fox2now.com/news/weather/high-pressure-brings-cold-air-to-st-louis/",
+      "publishedAt": "2026-12-07T11:32:22.000Z",
+      "lastChecked": "2026-12-07T17:01:42.182Z"
+    },
+    {
+      "id": "usa-he-loved-his-public-radio-job-then-alabama-passed-the-gulf-of-am-4",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-      "publishedAt": "2026-12-06T10:00:00.000Z",
-      "lastChecked": "2026-12-06T14:26:16.384Z"
+      "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
+      "publishedAt": "2026-12-07T10:01:00.000Z",
+      "lastChecked": "2026-12-07T17:01:41.827Z"
     },
     {
-      "id": "usa-fire-breaks-out-in-chinese-traffic-tunnel-killing-26-5",
+      "id": "usa-a-california-lawmaker-wants-to-stop-ai-from-being-used-to-write--5",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-      "publishedAt": "2026-12-06T09:20:25.000Z",
-      "lastChecked": "2026-12-06T14:26:16.384Z"
+      "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+      "publishedAt": "2026-12-07T10:00:00.000Z",
+      "lastChecked": "2026-12-07T17:01:41.827Z"
     },
     {
-      "id": "stl-investigation-underway-after-massive-st-louis-warehouse-fire-2",
+      "id": "stl-mandy-murphey-shares-personal-journey-of-loss-hope-and-healing-o-3",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Investigation underway after massive St. Louis warehouse fire",
-      "url": "https://fox2now.com/news/missouri/investigation-underway-after-massive-st-louis-warehouse-fire/",
-      "publishedAt": "2026-12-06T05:27:40.000Z",
-      "lastChecked": "2026-12-06T14:26:16.986Z"
+      "title": "Mandy Murphey shares personal journey of loss, hope and healing on The Vault",
+      "url": "https://fox2now.com/news/missouri/mandy-murphey-shares-personal-journey-of-loss-hope-and-healing-on-the-vault/",
+      "publishedAt": "2026-12-07T01:46:51.000Z",
+      "lastChecked": "2026-12-07T17:01:42.182Z"
     },
     {
-      "id": "stl-domestic-violence-resources-available-during-the-holiday-season-4",
+      "id": "stl-st-louis-ranked-among-the-nation-s-most-santa-obsessed-cities-4",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Domestic violence resources available during the holiday season",
-      "url": "https://fox2now.com/news/missouri/domestic-violence-resources-available-during-the-holiday-season/",
-      "publishedAt": "2026-12-06T05:12:45.000Z",
-      "lastChecked": "2026-12-06T14:26:16.986Z"
+      "title": "St. Louis ranked among the nation's most Santa-obsessed cities",
+      "url": "https://fox2now.com/news/missouri/st-louis-ranks-fifth-in-nations-most-santa-obsessed-cities/",
+      "publishedAt": "2026-12-06T21:40:27.000Z",
+      "lastChecked": "2026-12-07T17:01:42.182Z"
     },
     {
-      "id": "stl-man-shot-critically-injured-near-south-county-mall-1",
+      "id": "stl-security-staffer-killed-woman-injured-in-grove-shooting-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Man shot, critically injured near South County mall",
-      "url": "https://fox2now.com/news/missouri/person-shot-critically-injured-near-south-county-mall/",
-      "publishedAt": "2026-12-06T03:23:25.000Z",
-      "lastChecked": "2026-12-06T14:26:16.986Z"
-    },
-    {
-      "id": "stl-washu-women-s-soccer-wins-third-straight-national-championship-5",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "WashU women's soccer wins third straight national championship",
-      "url": "https://fox2now.com/sports/college/washu-womens-soccer-wins-third-straight-national-championship/",
-      "publishedAt": "2026-12-06T00:36:42.000Z",
-      "lastChecked": "2026-12-06T14:26:16.986Z"
-    },
-    {
-      "id": "stl-men-seeking-sex-robbed-at-gunpoint-at-st-louis-county-apartment--3",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Men seeking sex robbed at gunpoint at St. Louis County apartment; Trio charged",
-      "url": "https://fox2now.com/news/missouri/men-seeking-sex-robbed-at-gunpoint-at-st-louis-county-apartment-trio-charged/",
-      "publishedAt": "2026-12-05T21:21:19.000Z",
-      "lastChecked": "2026-12-06T14:26:16.986Z"
+      "title": "Security staffer killed, woman injured in Grove shooting",
+      "url": "https://fox2now.com/news/missouri/man-killed-woman-injured-in-shooting-in-the-grove/",
+      "publishedAt": "2026-12-06T16:52:25.000Z",
+      "lastChecked": "2026-12-07T17:01:42.182Z"
     }
   ]
 }
