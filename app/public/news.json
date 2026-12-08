@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:01:42.189Z",
+  "generatedAt": "2026-12-08T16:44:56.196Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "usa-tesla-and-spacex-call-off-a-merger-at-least-for-now-0",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Tesla and SpaceX call off a merger — at least for now",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-      "publishedAt": "2026-12-07T15:38:23.000Z",
-      "lastChecked": "2026-12-07T17:01:41.827Z"
-    },
-    {
-      "id": "usa-as-germany-s-far-right-afd-prepares-to-govern-its-first-state-re-1",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-      "publishedAt": "2026-12-07T15:38:13.000Z",
-      "lastChecked": "2026-12-07T17:01:41.827Z"
-    },
-    {
-      "id": "stl-he-created-an-incredible-legacy-imo-s-pizza-co-founder-dies-at-9-0",
+      "id": "stl-st-louis-mayor-heads-to-washington-dc-to-push-for-tornado-recove-0",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "'He created an incredible legacy': Imo's Pizza co-founder dies at 90",
-      "url": "https://fox2now.com/news/missouri/he-created-an-incredible-legacy-imos-pizza-co-founder-dies-at-90/",
-      "publishedAt": "2026-12-07T15:28:42.000Z",
-      "lastChecked": "2026-12-07T17:01:42.182Z"
+      "title": "St. Louis mayor heads to Washington, DC to push for tornado recovery funding",
+      "url": "https://fox2now.com/news/missouri/st-louis-mayor-heads-to-washington-dc-to-push-for-tornado-recovery-funding/",
+      "publishedAt": "2026-12-08T15:52:50.000Z",
+      "lastChecked": "2026-12-08T16:44:56.188Z"
     },
     {
-      "id": "usa-malaysia-deports-1-450-myanmar-nationals-including-children-desp-2",
+      "id": "usa-a-27-year-old-died-of-ebola-in-the-chaotic-aftermath-nothing-see-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-      "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
-      "publishedAt": "2026-12-07T13:51:42.000Z",
-      "lastChecked": "2026-12-07T17:01:41.827Z"
+      "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
+      "url": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
+      "publishedAt": "2026-12-08T15:48:09.000Z",
+      "lastChecked": "2026-12-08T16:44:55.841Z"
     },
     {
-      "id": "usa-gadi-eisenkot-set-to-become-israel-s-new-pm-and-chuck-schumer-wo-3",
+      "id": "usa-chinese-chef-s-u-s-death-sparks-outrage-in-china-as-asian-stars--1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-      "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-      "publishedAt": "2026-12-07T12:09:08.000Z",
-      "lastChecked": "2026-12-07T17:01:41.827Z"
+      "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+      "publishedAt": "2026-12-08T13:59:29.000Z",
+      "lastChecked": "2026-12-08T16:44:55.842Z"
     },
     {
-      "id": "stl-teenager-hit-killed-by-truck-on-i-270-in-south-st-louis-county-1",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Teenager hit, killed by truck on I-270 in south St. Louis County",
-      "url": "https://fox2now.com/news/missouri/teenager-struck-killed-on-i-270-in-south-st-louis-county/",
-      "publishedAt": "2026-12-07T12:04:15.000Z",
-      "lastChecked": "2026-12-07T17:01:42.182Z"
-    },
-    {
-      "id": "stl-high-pressure-brings-cold-air-to-st-louis-2",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "High pressure brings cold air to St. Louis",
-      "url": "https://fox2now.com/news/weather/high-pressure-brings-cold-air-to-st-louis/",
-      "publishedAt": "2026-12-07T11:32:22.000Z",
-      "lastChecked": "2026-12-07T17:01:42.182Z"
-    },
-    {
-      "id": "usa-he-loved-his-public-radio-job-then-alabama-passed-the-gulf-of-am-4",
+      "id": "usa-alexandria-ocasio-cortez-says-she-will-run-for-u-s-senate-2",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
-      "publishedAt": "2026-12-07T10:01:00.000Z",
-      "lastChecked": "2026-12-07T17:01:41.827Z"
+      "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+      "publishedAt": "2026-12-08T13:58:43.000Z",
+      "lastChecked": "2026-12-08T16:44:55.842Z"
     },
     {
-      "id": "usa-a-california-lawmaker-wants-to-stop-ai-from-being-used-to-write--5",
+      "id": "usa-a-far-right-party-will-lead-a-german-state-for-the-first-time-si-3",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
-      "publishedAt": "2026-12-07T10:00:00.000Z",
-      "lastChecked": "2026-12-07T17:01:41.827Z"
+      "title": "A far-right party will lead a German state for the first time since the Nazi era",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+      "publishedAt": "2026-12-08T12:29:28.000Z",
+      "lastChecked": "2026-12-08T16:44:55.842Z"
     },
     {
-      "id": "stl-mandy-murphey-shares-personal-journey-of-loss-hope-and-healing-o-3",
+      "id": "usa-scotus-weighs-voter-registration-case-and-trump-to-use-tiktok-se-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+      "publishedAt": "2026-12-08T11:57:52.000Z",
+      "lastChecked": "2026-12-08T16:44:55.842Z"
+    },
+    {
+      "id": "usa-rep-don-beyer-says-trump-s-arch-funding-upends-a-couple-hundred--5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
+      "publishedAt": "2026-12-08T11:52:35.000Z",
+      "lastChecked": "2026-12-08T16:44:55.842Z"
+    },
+    {
+      "id": "stl-modifying-temperatures-into-wednesday-spots-of-rain-by-thursday-4",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Mandy Murphey shares personal journey of loss, hope and healing on The Vault",
-      "url": "https://fox2now.com/news/missouri/mandy-murphey-shares-personal-journey-of-loss-hope-and-healing-on-the-vault/",
-      "publishedAt": "2026-12-07T01:46:51.000Z",
-      "lastChecked": "2026-12-07T17:01:42.182Z"
+      "title": "Modifying temperatures into Wednesday, spots of rain by Thursday",
+      "url": "https://fox2now.com/news/modifying-temperatures-into-wednesday-spots-of-rain-by-thursday/",
+      "publishedAt": "2026-12-08T11:41:28.000Z",
+      "lastChecked": "2026-12-08T16:44:56.188Z"
     },
     {
-      "id": "stl-st-louis-ranked-among-the-nation-s-most-santa-obsessed-cities-4",
+      "id": "stl-portion-of-i-270-closed-after-vehicle-fire-in-north-st-louis-cou-3",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "St. Louis ranked among the nation's most Santa-obsessed cities",
-      "url": "https://fox2now.com/news/missouri/st-louis-ranks-fifth-in-nations-most-santa-obsessed-cities/",
-      "publishedAt": "2026-12-06T21:40:27.000Z",
-      "lastChecked": "2026-12-07T17:01:42.182Z"
+      "title": "Portion of I-270 closed after vehicle fire in north St. Louis County",
+      "url": "https://fox2now.com/news/missouri/portion-of-i-270-closed-after-vehicle-fire-in-north-st-louis-county/",
+      "publishedAt": "2026-12-08T11:40:10.000Z",
+      "lastChecked": "2026-12-08T16:44:56.188Z"
     },
     {
-      "id": "stl-security-staffer-killed-woman-injured-in-grove-shooting-5",
+      "id": "stl-a-tornado-ripped-off-its-roof-now-this-st-louis-church-is-fighti-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Security staffer killed, woman injured in Grove shooting",
-      "url": "https://fox2now.com/news/missouri/man-killed-woman-injured-in-shooting-in-the-grove/",
-      "publishedAt": "2026-12-06T16:52:25.000Z",
-      "lastChecked": "2026-12-07T17:01:42.182Z"
+      "title": "A tornado ripped off its roof. Now this St. Louis church is fighting to survive",
+      "url": "https://fox2now.com/news/missouri/tornado-ripped-off-its-roof-now-this-st-louis-church-is-fighting-to-survive/",
+      "publishedAt": "2026-12-08T04:12:09.000Z",
+      "lastChecked": "2026-12-08T16:44:56.188Z"
+    },
+    {
+      "id": "stl-st-louis-county-health-director-to-resign-citing-clashes-with-co-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "St. Louis County health director to resign, citing clashes with county council",
+      "url": "https://fox2now.com/news/missouri/st-louis-county-health-director-to-resign-citing-clashes-with-county-council/",
+      "publishedAt": "2026-12-07T23:46:16.000Z",
+      "lastChecked": "2026-12-08T16:44:56.188Z"
+    },
+    {
+      "id": "stl-120m-sports-and-entertainment-complex-in-o-fallon-breaks-ground-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "$120M sports and entertainment complex in O'Fallon breaks ground",
+      "url": "https://fox2now.com/news/missouri/ground-breaks-on-120m-sports-and-entertainment-complex-in-ofallon/",
+      "publishedAt": "2026-12-07T23:00:31.000Z",
+      "lastChecked": "2026-12-08T16:44:56.188Z"
     }
   ]
 }
