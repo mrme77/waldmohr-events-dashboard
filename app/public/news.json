@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:58:35.263Z",
+  "generatedAt": "2026-12-10T20:54:02.452Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "stl-state-auditor-claims-missourians-were-overtaxed-11-million-in-tw-0",
+      "id": "stl-o-fallon-police-id-teenager-killed-by-officer-1",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "State auditor claims Missourians were overtaxed $11 million in two years",
-      "url": "https://fox2now.com/news/missouri/state-auditor-claims-missourians-were-overtaxed-11-million-in-two-years/",
-      "publishedAt": "2026-12-09T18:46:31.000Z",
-      "lastChecked": "2026-12-09T18:58:35.257Z"
+      "title": "O’Fallon Police ID teenager killed by officer",
+      "url": "https://fox2now.com/news/missouri/ofallon-police-id-teenager-killed-by-officer/",
+      "publishedAt": "2026-12-10T20:39:31.000Z",
+      "lastChecked": "2026-12-10T20:54:02.395Z"
     },
     {
-      "id": "stl-ex-st-louis-mayor-tishaura-jones-takes-new-leadership-role-in-ma-2",
+      "id": "usa-jensen-huang-tells-lawmakers-nvidia-will-overhaul-chip-sales-out-0",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+      "publishedAt": "2026-12-10T20:19:00.000Z",
+      "lastChecked": "2026-12-10T20:54:02.448Z"
+    },
+    {
+      "id": "stl-two-juveniles-arrested-after-armed-carjacking-in-alton-4",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Ex-St. Louis mayor Tishaura Jones takes new leadership role in Maryland",
-      "url": "https://fox2now.com/news/missouri/ex-st-louis-mayor-tishaura-jones-takes-new-leadership-role-in-maryland/",
-      "publishedAt": "2026-12-09T18:36:13.000Z",
-      "lastChecked": "2026-12-09T18:58:35.257Z"
+      "title": "Two juveniles arrested after armed carjacking in Alton",
+      "url": "https://fox2now.com/news/illinois/two-juveniles-arrested-after-armed-carjacking-in-alton/",
+      "publishedAt": "2026-12-10T19:54:57.000Z",
+      "lastChecked": "2026-12-10T20:54:02.395Z"
     },
     {
-      "id": "usa-republicans-are-on-divergent-paths-as-they-try-to-avoid-another--0",
+      "id": "usa-do-mosquitoes-like-beer-drinkers-shun-sunscreen-users-an-offbeat-1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
-      "publishedAt": "2026-12-09T18:20:36.000Z",
-      "lastChecked": "2026-12-09T18:58:35.214Z"
+      "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
+      "publishedAt": "2026-12-10T19:01:50.000Z",
+      "lastChecked": "2026-12-10T20:54:02.448Z"
     },
     {
-      "id": "usa-jensen-huang-didn-t-start-the-leather-jacket-trend-and-he-won-t--1",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
-      "publishedAt": "2026-12-09T16:20:13.000Z",
-      "lastChecked": "2026-12-09T18:58:35.214Z"
-    },
-    {
-      "id": "stl-st-louis-science-center-delays-opening-wednesday-morning-due-to--4",
+      "id": "stl-department-of-public-safety-reports-14-covid-19-cases-at-city-ju-2",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "St. Louis Science Center delays opening Wednesday morning due to power outage",
-      "url": "https://fox2now.com/news/missouri/st-louis-science-center-unable-to-open-wednesday-morning-due-to-power-outage/",
-      "publishedAt": "2026-12-09T16:05:43.000Z",
-      "lastChecked": "2026-12-09T18:58:35.257Z"
+      "title": "Department of Public Safety reports 14 COVID-19 cases at City Justice Center",
+      "url": "https://fox2now.com/news/missouri/department-of-public-safety-reports-14-covid-19-cases-at-city-justice-center/",
+      "publishedAt": "2026-12-10T18:52:53.000Z",
+      "lastChecked": "2026-12-10T20:54:02.395Z"
     },
     {
-      "id": "stl-extra-blues-ticket-leads-to-unexpected-friendship-between-strang-3",
+      "id": "stl-snow-chances-return-to-st-louis-this-weekend-how-much-could-we-s-0",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Extra Blues ticket leads to unexpected friendship between strangers",
-      "url": "https://fox2now.com/sports/st-louis-blues/extra-blues-ticket-leads-to-unexpected-friendship-between-strangers/",
-      "publishedAt": "2026-12-09T15:19:45.000Z",
-      "lastChecked": "2026-12-09T18:58:35.257Z"
+      "title": "Snow chances return to St. Louis this weekend - How much could we see?",
+      "url": "https://fox2now.com/news/missouri/snow-chances-return-to-st-louis-this-weekend-how-much-could-we-see/",
+      "publishedAt": "2026-12-10T18:12:46.000Z",
+      "lastChecked": "2026-12-10T20:54:02.395Z"
     },
     {
-      "id": "stl-missouri-flu-cases-more-than-triple-as-holiday-gatherings-approa-5",
+      "id": "usa-census-bureau-report-undercuts-trump-s-bid-to-limit-data-for-pro-2",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
+      "publishedAt": "2026-12-10T18:00:11.000Z",
+      "lastChecked": "2026-12-10T20:54:02.448Z"
+    },
+    {
+      "id": "usa-the-once-unthinkable-idea-gaining-traction-in-college-sports-col-3",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
+      "publishedAt": "2026-12-10T17:26:38.000Z",
+      "lastChecked": "2026-12-10T20:54:02.448Z"
+    },
+    {
+      "id": "usa-trump-administration-strips-aba-s-authority-to-accredit-law-scho-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Trump administration strips ABA's authority to accredit law schools",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
+      "publishedAt": "2026-12-10T16:24:06.000Z",
+      "lastChecked": "2026-12-10T20:54:02.448Z"
+    },
+    {
+      "id": "usa-greetings-from-a-nairobi-market-where-the-west-s-unwanted-clothe-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
+      "publishedAt": "2026-12-10T14:58:59.000Z",
+      "lastChecked": "2026-12-10T20:54:02.448Z"
+    },
+    {
+      "id": "stl-five-years-later-remembering-the-deadly-amazon-warehouse-tornado-3",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Missouri flu cases more than triple as holiday gatherings approach",
-      "url": "https://fox2now.com/health-3/missouri-flu-cases-more-than-triple-as-holiday-gatherings-approach/",
-      "publishedAt": "2026-12-09T14:04:23.000Z",
-      "lastChecked": "2026-12-09T18:58:35.257Z"
+      "title": "Five years later: Remembering the deadly Amazon warehouse tornado in Edwardsville",
+      "url": "https://fox2now.com/news/illinois/five-years-later-remembering-the-deadly-amazon-warehouse-tornado-in-edwardsville/",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "lastChecked": "2026-12-10T20:54:02.395Z"
     },
     {
-      "id": "usa-hacks-on-water-facilities-more-widespread-than-previously-though-2",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Hacks on water facilities more widespread than previously thought, new research finds",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
-      "publishedAt": "2026-12-09T13:00:00.000Z",
-      "lastChecked": "2026-12-09T18:58:35.214Z"
-    },
-    {
-      "id": "stl-winning-781m-mega-millions-jackpot-ticket-purchased-in-wood-rive-1",
+      "id": "stl-person-killed-in-overnight-rollover-crash-in-north-st-louis-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Winning $781M Mega Millions jackpot ticket purchased in Wood River",
-      "url": "https://fox2now.com/news/illinois/winning-781m-mega-millions-jackpot-ticket-purchased-in-wood-river/",
-      "publishedAt": "2026-12-09T12:45:16.000Z",
-      "lastChecked": "2026-12-09T18:58:35.257Z"
-    },
-    {
-      "id": "usa-scotus-to-weigh-third-country-deportation-policy-and-ceo-accused-3",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
-      "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
-      "publishedAt": "2026-12-09T12:10:33.000Z",
-      "lastChecked": "2026-12-09T18:58:35.214Z"
-    },
-    {
-      "id": "usa-are-you-shopping-for-aca-health-insurance-tell-us-about-your-exp-4",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Are you shopping for ACA health insurance? Tell us about your experience",
-      "url": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
-      "publishedAt": "2026-12-09T10:00:00.000Z",
-      "lastChecked": "2026-12-09T18:58:35.214Z"
-    },
-    {
-      "id": "usa-syrians-celebrate-the-anniversary-of-the-fall-of-a-dictator-5",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Syrians celebrate the anniversary of the fall of a dictator",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-      "publishedAt": "2026-12-09T10:00:00.000Z",
-      "lastChecked": "2026-12-09T18:58:35.214Z"
+      "title": "Person killed in overnight rollover crash in north St. Louis",
+      "url": "https://fox2now.com/news/missouri/person-killed-in-overnight-rollover-crash-in-north-st-louis/",
+      "publishedAt": "2026-12-10T11:30:31.000Z",
+      "lastChecked": "2026-12-10T20:54:02.395Z"
     }
   ]
 }
