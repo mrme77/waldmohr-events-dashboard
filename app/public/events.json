@@ -1,5 +1,26 @@
 {
-  "generatedAt": "2026-12-10T20:54:02.237Z",
+  "generatedAt": "2026-12-11T21:58:40.189Z",
   "source": "https://www.waldmohr-aktuell.de/",
-  "events": []
+  "events": [
+    {
+      "id": "weihnachtsliches-familienkonzert",
+      "title": "Weihnachtsliches Familienkonzert",
+      "originalTitle": "Weihnachtsliches Familienkonzert",
+      "summary": "Weihnachtsliches Familienkonzert is a public Waldmohr Aktuell source item. It may be relevant for family, culture planning. The event date was inferred from explicit source text. Open the source link for the full German details.",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "venue": "Waldmohr",
+      "tags": [
+        "community",
+        "family",
+        "culture"
+      ],
+      "familyRelevance": "Potential family outing or kid-relevant local event; confirm details at the source.",
+      "sourceUrl": "https://www.waldmohr-aktuell.de/weihnachtsliches-familienkonzert/",
+      "postDate": "2026-12-11",
+      "lastChecked": "2026-12-11",
+      "status": "upcoming",
+      "dateConfidence": "inferred"
+    }
+  ]
 }

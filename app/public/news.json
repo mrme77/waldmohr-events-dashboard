@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:54:02.452Z",
+  "generatedAt": "2026-12-11T21:58:40.619Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "stl-o-fallon-police-id-teenager-killed-by-officer-1",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "O’Fallon Police ID teenager killed by officer",
-      "url": "https://fox2now.com/news/missouri/ofallon-police-id-teenager-killed-by-officer/",
-      "publishedAt": "2026-12-10T20:39:31.000Z",
-      "lastChecked": "2026-12-10T20:54:02.395Z"
-    },
-    {
-      "id": "usa-jensen-huang-tells-lawmakers-nvidia-will-overhaul-chip-sales-out-0",
+      "id": "usa-police-respond-to-milwaukee-shooting-mayor-s-office-says-possibl-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
-      "publishedAt": "2026-12-10T20:19:00.000Z",
-      "lastChecked": "2026-12-10T20:54:02.448Z"
+      "title": "Police respond to Milwaukee shooting, mayor's office says possibly 'multiple victims'",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+      "publishedAt": "2026-12-11T20:51:10.000Z",
+      "lastChecked": "2026-12-11T21:58:40.612Z"
     },
     {
-      "id": "stl-two-juveniles-arrested-after-armed-carjacking-in-alton-4",
+      "id": "stl-cardinals-cancel-winter-warmup-caravan-fan-events-amid-mlb-locko-2",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Two juveniles arrested after armed carjacking in Alton",
-      "url": "https://fox2now.com/news/illinois/two-juveniles-arrested-after-armed-carjacking-in-alton/",
-      "publishedAt": "2026-12-10T19:54:57.000Z",
-      "lastChecked": "2026-12-10T20:54:02.395Z"
+      "title": "Cardinals cancel Winter Warmup, Caravan fan events amid MLB lockout",
+      "url": "https://fox2now.com/sports/st-louis-cardinals/cardinals-cancel-winter-warmup-caravan-fan-events-amid-mlb-lockout/",
+      "publishedAt": "2026-12-11T20:48:30.000Z",
+      "lastChecked": "2026-12-11T21:58:40.361Z"
     },
     {
-      "id": "usa-do-mosquitoes-like-beer-drinkers-shun-sunscreen-users-an-offbeat-1",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
-      "url": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
-      "publishedAt": "2026-12-10T19:01:50.000Z",
-      "lastChecked": "2026-12-10T20:54:02.448Z"
-    },
-    {
-      "id": "stl-department-of-public-safety-reports-14-covid-19-cases-at-city-ju-2",
+      "id": "stl-man-arrested-for-child-sex-crimes-in-alton-now-in-ice-custody-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Department of Public Safety reports 14 COVID-19 cases at City Justice Center",
-      "url": "https://fox2now.com/news/missouri/department-of-public-safety-reports-14-covid-19-cases-at-city-justice-center/",
-      "publishedAt": "2026-12-10T18:52:53.000Z",
-      "lastChecked": "2026-12-10T20:54:02.395Z"
+      "title": "Man arrested for child sex crimes in Alton now in ICE custody",
+      "url": "https://fox2now.com/news/illinois/man-arrested-for-child-sex-crimes-in-alton-now-in-ice-custody/",
+      "publishedAt": "2026-12-11T20:05:43.000Z",
+      "lastChecked": "2026-12-11T21:58:40.361Z"
     },
     {
-      "id": "stl-snow-chances-return-to-st-louis-this-weekend-how-much-could-we-s-0",
+      "id": "usa-sports-romance-is-scoring-big-right-now-and-real-life-teams-are--1",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
+      "publishedAt": "2026-12-11T19:02:25.000Z",
+      "lastChecked": "2026-12-11T21:58:40.612Z"
+    },
+    {
+      "id": "stl-stl-social-media-star-matt-lombard-is-flying-santa-to-st-peters--3",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Snow chances return to St. Louis this weekend - How much could we see?",
-      "url": "https://fox2now.com/news/missouri/snow-chances-return-to-st-louis-this-weekend-how-much-could-we-see/",
-      "publishedAt": "2026-12-10T18:12:46.000Z",
-      "lastChecked": "2026-12-10T20:54:02.395Z"
+      "title": "STL social media star Matt Lombard is flying Santa to St. Peters to help children in need",
+      "url": "https://fox2now.com/news/missouri/stl-social-media-star-matt-lombard-is-flying-santa-to-st-peters-to-help-children-in-need/",
+      "publishedAt": "2026-12-11T18:44:28.000Z",
+      "lastChecked": "2026-12-11T21:58:40.361Z"
     },
     {
-      "id": "usa-census-bureau-report-undercuts-trump-s-bid-to-limit-data-for-pro-2",
+      "id": "usa-guggenheim-abu-dhabi-opens-casting-a-light-on-global-pop-art-2",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
-      "publishedAt": "2026-12-10T18:00:11.000Z",
-      "lastChecked": "2026-12-10T20:54:02.448Z"
+      "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+      "publishedAt": "2026-12-11T18:26:52.000Z",
+      "lastChecked": "2026-12-11T21:58:40.612Z"
     },
     {
-      "id": "usa-the-once-unthinkable-idea-gaining-traction-in-college-sports-col-3",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
-      "publishedAt": "2026-12-10T17:26:38.000Z",
-      "lastChecked": "2026-12-10T20:54:02.448Z"
-    },
-    {
-      "id": "usa-trump-administration-strips-aba-s-authority-to-accredit-law-scho-4",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Trump administration strips ABA's authority to accredit law schools",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
-      "publishedAt": "2026-12-10T16:24:06.000Z",
-      "lastChecked": "2026-12-10T20:54:02.448Z"
-    },
-    {
-      "id": "usa-greetings-from-a-nairobi-market-where-the-west-s-unwanted-clothe-5",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
-      "url": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
-      "publishedAt": "2026-12-10T14:58:59.000Z",
-      "lastChecked": "2026-12-10T20:54:02.448Z"
-    },
-    {
-      "id": "stl-five-years-later-remembering-the-deadly-amazon-warehouse-tornado-3",
+      "id": "stl-online-gun-sale-leads-to-deadly-shooting-in-st-louis-county-teen-4",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Five years later: Remembering the deadly Amazon warehouse tornado in Edwardsville",
-      "url": "https://fox2now.com/news/illinois/five-years-later-remembering-the-deadly-amazon-warehouse-tornado-in-edwardsville/",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "lastChecked": "2026-12-10T20:54:02.395Z"
+      "title": "Online gun sale leads to deadly shooting in St. Louis County, teen charged",
+      "url": "https://fox2now.com/news/missouri/online-gun-sale-leads-to-deadly-shooting-in-st-louis-county-teen-charged/",
+      "publishedAt": "2026-12-11T18:23:02.000Z",
+      "lastChecked": "2026-12-11T21:58:40.361Z"
     },
     {
-      "id": "stl-person-killed-in-overnight-rollover-crash-in-north-st-louis-5",
+      "id": "usa-public-square-how-a-story-about-an-election-became-a-series-abou-3",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Public Square: How a story about an election became a series about community",
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+      "publishedAt": "2026-12-11T17:55:20.000Z",
+      "lastChecked": "2026-12-11T21:58:40.612Z"
+    },
+    {
+      "id": "stl-bjc-calls-out-anthem-for-ending-medicaid-contract-impacting-more-0",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Person killed in overnight rollover crash in north St. Louis",
-      "url": "https://fox2now.com/news/missouri/person-killed-in-overnight-rollover-crash-in-north-st-louis/",
-      "publishedAt": "2026-12-10T11:30:31.000Z",
-      "lastChecked": "2026-12-10T20:54:02.395Z"
+      "title": "BJC calls out Anthem for ending Medicaid contract, impacting more than 34K patients",
+      "url": "https://fox2now.com/news/missouri/bjc-calls-out-anthem-for-ending-medicaid-contract-impacting-more-than-34k-patients/",
+      "publishedAt": "2026-12-11T17:34:18.000Z",
+      "lastChecked": "2026-12-11T21:58:40.361Z"
+    },
+    {
+      "id": "usa-indonesia-elects-new-vice-president-as-authorities-probe-alleged-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Indonesia elects new vice president as authorities probe alleged plot",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+      "publishedAt": "2026-12-11T13:55:39.000Z",
+      "lastChecked": "2026-12-11T21:58:40.612Z"
+    },
+    {
+      "id": "usa-eisenkot-becomes-israel-s-new-pm-and-why-diane-rehm-wants-a-phys-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+      "publishedAt": "2026-12-11T12:14:30.000Z",
+      "lastChecked": "2026-12-11T21:58:40.612Z"
+    },
+    {
+      "id": "stl-tracking-the-next-snow-chance-in-st-louis-this-weekend-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Tracking the next snow chance in St. Louis this weekend",
+      "url": "https://fox2now.com/news/tracking-the-next-snow-chance-in-st-louis-this-weekend/",
+      "publishedAt": "2026-12-11T11:52:53.000Z",
+      "lastChecked": "2026-12-11T21:58:40.361Z"
     }
   ]
 }
