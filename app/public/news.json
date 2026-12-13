@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:45:34.750Z",
+  "generatedAt": "2026-12-13T19:57:10.231Z",
   "sources": [
     {
       "id": "usa",
@@ -16,14 +16,114 @@
   ],
   "items": [
     {
-      "id": "usa-one-of-the-biggest-meteor-showers-of-the-year-peaks-sunday-here--0",
+      "id": "usa-new-york-archbishop-named-among-pope-leo-s-first-new-cardinals-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
-      "publishedAt": "2026-12-12T20:20:28.000Z",
-      "lastChecked": "2026-12-12T20:45:34.539Z"
+      "title": "New York Archbishop named among Pope Leo's first new cardinals",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+      "publishedAt": "2026-12-13T17:58:29.000Z",
+      "lastChecked": "2026-12-13T19:57:10.223Z"
+    },
+    {
+      "id": "usa-lee-majors-who-starred-in-the-fall-guy-and-the-six-million-dolla-1",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+      "publishedAt": "2026-12-13T16:15:09.000Z",
+      "lastChecked": "2026-12-13T19:57:10.223Z"
+    },
+    {
+      "id": "stl-firefighters-police-respond-to-massive-house-fire-in-north-st-lo-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Firefighters, police respond to massive house fire in North St. Louis",
+      "url": "https://fox2now.com/news/firefighters-police-respond-to-massive-house-fire-in-north-st-louis/",
+      "publishedAt": "2026-12-13T15:02:05.000Z",
+      "lastChecked": "2026-12-13T19:57:10.219Z"
+    },
+    {
+      "id": "stl-winter-weather-advisory-for-st-louis-monday-0",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Winter Weather Advisory for St. Louis Monday",
+      "url": "https://fox2now.com/news/winter-weather-advisory-for-st-louis-monday/",
+      "publishedAt": "2026-12-13T13:26:29.000Z",
+      "lastChecked": "2026-12-13T19:57:10.219Z"
+    },
+    {
+      "id": "usa-a-116-year-old-pennsylvania-woman-has-been-named-the-world-s-old-2",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+      "publishedAt": "2026-12-13T12:45:12.000Z",
+      "lastChecked": "2026-12-13T19:57:10.223Z"
+    },
+    {
+      "id": "usa-judge-blocks-trump-s-dc-golf-course-redo-in-latest-setback-for-t-3",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+      "publishedAt": "2026-12-13T12:04:23.000Z",
+      "lastChecked": "2026-12-13T19:57:10.223Z"
+    },
+    {
+      "id": "usa-protest-against-israel-s-new-government-leads-to-arrests-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Protest against Israel's new government leads to arrests",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+      "publishedAt": "2026-12-13T11:52:27.000Z",
+      "lastChecked": "2026-12-13T19:57:10.223Z"
+    },
+    {
+      "id": "usa-he-went-to-buy-a-couch-that-s-when-he-found-out-he-could-be-sent-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+      "publishedAt": "2026-12-13T10:00:00.000Z",
+      "lastChecked": "2026-12-13T19:57:10.223Z"
+    },
+    {
+      "id": "stl-st-louis-residents-grab-supplies-ahead-of-winter-storm-3",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "St. Louis residents grab supplies ahead of winter storm",
+      "url": "https://fox2now.com/news/missouri/st-louis-residents-grab-supplies-ahead-of-winter-storm/",
+      "publishedAt": "2026-12-13T05:04:23.000Z",
+      "lastChecked": "2026-12-13T19:57:10.219Z"
+    },
+    {
+      "id": "stl-st-louis-city-sc-s-season-ends-with-western-conference-final-los-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "St. Louis CITY SC's season ends with Western Conference Final loss to Vancouver",
+      "url": "https://fox2now.com/sports/stl-city-sc/st-louis-city-scs-season-ends-with-western-conference-final-loss-to-vancouver/",
+      "publishedAt": "2026-12-13T04:54:56.000Z",
+      "lastChecked": "2026-12-13T19:57:10.219Z"
+    },
+    {
+      "id": "stl-cabela-s-in-hazelwood-to-close-doors-next-month-4",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Cabela's in Hazelwood to close doors next month",
+      "url": "https://fox2now.com/news/missouri/cabelas-in-hazelwood-to-close-doors-next-month/",
+      "publishedAt": "2026-12-12T23:11:09.000Z",
+      "lastChecked": "2026-12-13T19:57:10.219Z"
     },
     {
       "id": "stl-st-charles-county-police-warn-of-banking-scam-after-man-loses-25-5",
@@ -33,107 +133,7 @@
       "title": "St. Charles County police warn of banking scam after man loses $25,000",
       "url": "https://fox2now.com/news/missouri/st-charles-county-police-warn-of-banking-scam-after-man-loses-25000/",
       "publishedAt": "2026-12-12T19:31:04.000Z",
-      "lastChecked": "2026-12-12T20:45:34.746Z"
-    },
-    {
-      "id": "stl-woman-shot-killed-in-bellefontaine-neighbors-suspect-in-custody-2",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Woman shot, killed in Bellefontaine Neighbors; Suspect in custody",
-      "url": "https://fox2now.com/news/missouri/woman-shot-killed-in-bellefontaine-neighbors-suspect-in-custody/",
-      "publishedAt": "2026-12-12T18:30:45.000Z",
-      "lastChecked": "2026-12-12T20:45:34.746Z"
-    },
-    {
-      "id": "usa-nationwide-rallies-to-honor-jacky-liang-chinese-chef-killed-in-t-1",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-      "publishedAt": "2026-12-12T18:21:24.000Z",
-      "lastChecked": "2026-12-12T20:45:34.539Z"
-    },
-    {
-      "id": "stl-st-louis-police-arrest-man-accused-of-shooting-at-a-pick-up-truc-4",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "St. Louis police arrest man accused of shooting at a pick-up truck",
-      "url": "https://fox2now.com/news/missouri/st-louis-police-arrest-man-accused-of-shooting-at-a-pick-up-truck/",
-      "publishedAt": "2026-12-12T18:12:43.000Z",
-      "lastChecked": "2026-12-12T20:45:34.746Z"
-    },
-    {
-      "id": "stl-man-found-dead-in-st-louis-walnut-park-east-neighborhood-3",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Man found dead in St. Louis' Walnut Park East neighborhood",
-      "url": "https://fox2now.com/news/man-found-dead-in-st-louis-walnut-park-east-neighborhood/",
-      "publishedAt": "2026-12-12T15:18:01.000Z",
-      "lastChecked": "2026-12-12T20:45:34.746Z"
-    },
-    {
-      "id": "usa-catalan-separatist-puigdemont-returns-to-spain-after-9-years-in--2",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-      "publishedAt": "2026-12-12T14:05:15.000Z",
-      "lastChecked": "2026-12-12T20:45:34.539Z"
-    },
-    {
-      "id": "stl-how-to-watch-st-louis-city-sc-s-western-conference-final-match-1",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "How to watch St. Louis CITY SC's Western Conference Final match",
-      "url": "https://fox2now.com/sports/stl-city-sc/how-to-watch-st-louis-city-scs-western-conference-final-match/",
-      "publishedAt": "2026-12-12T14:00:00.000Z",
-      "lastChecked": "2026-12-12T20:45:34.745Z"
-    },
-    {
-      "id": "stl-snow-returning-to-st-louis-area-monday-0",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Snow returning to St. Louis area Monday",
-      "url": "https://fox2now.com/news/snow-returning-to-st-louis-area-monday/",
-      "publishedAt": "2026-12-12T13:50:05.000Z",
-      "lastChecked": "2026-12-12T20:45:34.745Z"
-    },
-    {
-      "id": "usa-perspective-let-the-woman-have-her-lobster-salad-3",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Perspective: Let the woman have her lobster salad!",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
-      "publishedAt": "2026-12-12T13:00:00.000Z",
-      "lastChecked": "2026-12-12T20:45:34.539Z"
-    },
-    {
-      "id": "usa-milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-a-4",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
-      "publishedAt": "2026-12-12T12:40:44.000Z",
-      "lastChecked": "2026-12-12T20:45:34.539Z"
-    },
-    {
-      "id": "usa-data-centers-are-eyesores-better-design-could-help-more-than-jus-5",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Data centers are eyesores. Better design could help more than just their looks",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "lastChecked": "2026-12-12T20:45:34.539Z"
+      "lastChecked": "2026-12-13T19:57:10.219Z"
     }
   ]
 }
