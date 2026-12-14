@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:57:10.231Z",
+  "generatedAt": "2026-12-14T22:42:21.592Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "usa-new-york-archbishop-named-among-pope-leo-s-first-new-cardinals-0",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "New York Archbishop named among Pope Leo's first new cardinals",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
-      "publishedAt": "2026-12-13T17:58:29.000Z",
-      "lastChecked": "2026-12-13T19:57:10.223Z"
-    },
-    {
-      "id": "usa-lee-majors-who-starred-in-the-fall-guy-and-the-six-million-dolla-1",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
-      "publishedAt": "2026-12-13T16:15:09.000Z",
-      "lastChecked": "2026-12-13T19:57:10.223Z"
-    },
-    {
-      "id": "stl-firefighters-police-respond-to-massive-house-fire-in-north-st-lo-2",
+      "id": "stl-man-accused-of-stealing-flowers-caught-in-wentzville-court-contr-3",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Firefighters, police respond to massive house fire in North St. Louis",
-      "url": "https://fox2now.com/news/firefighters-police-respond-to-massive-house-fire-in-north-st-louis/",
-      "publishedAt": "2026-12-13T15:02:05.000Z",
-      "lastChecked": "2026-12-13T19:57:10.219Z"
+      "title": "Man accused of stealing flowers caught in Wentzville court controversy",
+      "url": "https://fox2now.com/news/fox-files/man-accused-of-stealing-flowers-caught-in-wentzville-court-controversy/",
+      "publishedAt": "2026-12-14T22:24:15.000Z",
+      "lastChecked": "2026-12-14T22:42:21.587Z"
     },
     {
-      "id": "stl-winter-weather-advisory-for-st-louis-monday-0",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Winter Weather Advisory for St. Louis Monday",
-      "url": "https://fox2now.com/news/winter-weather-advisory-for-st-louis-monday/",
-      "publishedAt": "2026-12-13T13:26:29.000Z",
-      "lastChecked": "2026-12-13T19:57:10.219Z"
-    },
-    {
-      "id": "usa-a-116-year-old-pennsylvania-woman-has-been-named-the-world-s-old-2",
+      "id": "usa-supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-      "publishedAt": "2026-12-13T12:45:12.000Z",
-      "lastChecked": "2026-12-13T19:57:10.223Z"
+      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+      "publishedAt": "2026-12-14T22:01:23.000Z",
+      "lastChecked": "2026-12-14T22:42:21.163Z"
     },
     {
-      "id": "usa-judge-blocks-trump-s-dc-golf-course-redo-in-latest-setback-for-t-3",
+      "id": "stl-suspected-arsonist-charged-for-duplex-fire-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Suspected arsonist charged for duplex fire",
+      "url": "https://fox2now.com/news/missouri/suspected-arsonist-charged-for-duplex-fire/",
+      "publishedAt": "2026-12-14T21:27:37.000Z",
+      "lastChecked": "2026-12-14T22:42:21.587Z"
+    },
+    {
+      "id": "stl-five-more-alleged-gang-members-indicted-in-7-st-louis-killings-i-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Five more alleged gang members indicted in 7 St. Louis killings, including two SLU students",
+      "url": "https://fox2now.com/news/missouri/five-more-alleged-gang-members-indicted-in-7-st-louis-killings-including-two-slu-students/",
+      "publishedAt": "2026-12-14T19:32:17.000Z",
+      "lastChecked": "2026-12-14T22:42:21.587Z"
+    },
+    {
+      "id": "usa-brazil-s-chief-raoni-who-took-the-fight-for-the-amazon-global-di-1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
-      "publishedAt": "2026-12-13T12:04:23.000Z",
-      "lastChecked": "2026-12-13T19:57:10.223Z"
+      "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+      "publishedAt": "2026-12-14T19:04:49.000Z",
+      "lastChecked": "2026-12-14T22:42:21.163Z"
     },
     {
-      "id": "usa-protest-against-israel-s-new-government-leads-to-arrests-4",
+      "id": "stl-mayor-spencer-announces-new-director-of-st-louis-lambert-interna-4",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Mayor Spencer announces new director of St. Louis Lambert International Airport",
+      "url": "https://fox2now.com/news/missouri/mayor-spencer-announces-new-director-of-st-louis-lambert-international-airport/",
+      "publishedAt": "2026-12-14T19:04:41.000Z",
+      "lastChecked": "2026-12-14T22:42:21.587Z"
+    },
+    {
+      "id": "usa-cosmic-ray-neutron-sensors-sound-like-sci-fi-they-re-real-and-a--2",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Protest against Israel's new government leads to arrests",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
-      "publishedAt": "2026-12-13T11:52:27.000Z",
-      "lastChecked": "2026-12-13T19:57:10.223Z"
+      "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
+      "publishedAt": "2026-12-14T14:33:06.000Z",
+      "lastChecked": "2026-12-14T22:42:21.163Z"
     },
     {
-      "id": "usa-he-went-to-buy-a-couch-that-s-when-he-found-out-he-could-be-sent-5",
+      "id": "usa-breaking-with-netanyahu-israel-s-new-government-launches-oct-7-i-3",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
-      "publishedAt": "2026-12-13T10:00:00.000Z",
-      "lastChecked": "2026-12-13T19:57:10.223Z"
+      "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+      "publishedAt": "2026-12-14T12:42:40.000Z",
+      "lastChecked": "2026-12-14T22:42:21.163Z"
     },
     {
-      "id": "stl-st-louis-residents-grab-supplies-ahead-of-winter-storm-3",
+      "id": "usa-trump-hosts-g20-summit-in-florida-and-white-house-holds-a-hearin-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+      "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+      "publishedAt": "2026-12-14T12:02:02.000Z",
+      "lastChecked": "2026-12-14T22:42:21.163Z"
+    },
+    {
+      "id": "stl-tracking-st-louis-snow-038-changing-road-conditions-0",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "St. Louis residents grab supplies ahead of winter storm",
-      "url": "https://fox2now.com/news/missouri/st-louis-residents-grab-supplies-ahead-of-winter-storm/",
-      "publishedAt": "2026-12-13T05:04:23.000Z",
-      "lastChecked": "2026-12-13T19:57:10.219Z"
+      "title": "Tracking St. Louis snow &#038; changing road conditions",
+      "url": "https://fox2now.com/news/weather/snow-takes-over-monday-1-to-2-inches-expected-for-metro-st-louis/",
+      "publishedAt": "2026-12-14T11:34:15.000Z",
+      "lastChecked": "2026-12-14T22:42:21.587Z"
     },
     {
-      "id": "stl-st-louis-city-sc-s-season-ends-with-western-conference-final-los-1",
+      "id": "usa-meat-grown-from-animal-cells-is-showing-up-on-menus-what-is-it-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Meat grown from animal cells is showing up on menus. What is it?",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "lastChecked": "2026-12-14T22:42:21.163Z"
+    },
+    {
+      "id": "stl-list-st-louis-area-winter-weather-closings-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "St. Louis CITY SC's season ends with Western Conference Final loss to Vancouver",
-      "url": "https://fox2now.com/sports/stl-city-sc/st-louis-city-scs-season-ends-with-western-conference-final-loss-to-vancouver/",
-      "publishedAt": "2026-12-13T04:54:56.000Z",
-      "lastChecked": "2026-12-13T19:57:10.219Z"
-    },
-    {
-      "id": "stl-cabela-s-in-hazelwood-to-close-doors-next-month-4",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Cabela's in Hazelwood to close doors next month",
-      "url": "https://fox2now.com/news/missouri/cabelas-in-hazelwood-to-close-doors-next-month/",
-      "publishedAt": "2026-12-12T23:11:09.000Z",
-      "lastChecked": "2026-12-13T19:57:10.219Z"
-    },
-    {
-      "id": "stl-st-charles-county-police-warn-of-banking-scam-after-man-loses-25-5",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "St. Charles County police warn of banking scam after man loses $25,000",
-      "url": "https://fox2now.com/news/missouri/st-charles-county-police-warn-of-banking-scam-after-man-loses-25000/",
-      "publishedAt": "2026-12-12T19:31:04.000Z",
-      "lastChecked": "2026-12-13T19:57:10.219Z"
+      "title": "List: St. Louis-area winter weather closings",
+      "url": "https://fox2now.com/news/missouri/list-st-louis-area-winter-weather-closings-for-dec-14/",
+      "publishedAt": "2026-12-14T02:14:05.000Z",
+      "lastChecked": "2026-12-14T22:42:21.587Z"
     }
   ]
 }
