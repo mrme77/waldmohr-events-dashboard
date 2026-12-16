@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T01:13:28.156Z",
+  "generatedAt": "2026-12-16T15:59:01.829Z",
   "source": "https://abfallwirtschaft.landkreis-kusel.de/",
   "events": [
     {
-      "id": "trash-f9d889b4e6e6b2fbecfa124e37f2f79f",
+      "id": "trash-9ea55d18a80ff7e0edd2110abc98acb1",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -22,7 +22,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-81556b53bd38f85332bda4a519890de4",
+      "id": "trash-a1b2d626969294369f0fc11f04d83afa",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -41,7 +41,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-d64bd0a6cd80e90d57f33873115c73d6",
+      "id": "trash-ffb4b8cb51b5a5fe01dacf258059c0db",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -60,7 +60,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-b26d4065189c2fa6aea30dcd31989c5d",
+      "id": "trash-3df1fbc29255b32b72e1c3da5e3db1c7",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -79,7 +79,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-8b5ad0830ad4e3828635ff96ca155728",
+      "id": "trash-a30cecd4b8377110bf67a39448a638cf",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -98,7 +98,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-f258da87fbe4caa4e8754a407a92d30f",
+      "id": "trash-0af1f1da58dd2e932f8f4e7511400122",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -117,7 +117,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-191c1115d04907c370affbe36e8fe26b",
+      "id": "trash-b9df0c547d0f4221494ed6aa01e5588f",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -136,7 +136,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-fda8fb15dd077948f88d3bb4ba5c0d95",
+      "id": "trash-99f4e991428996d54689226db25d1a04",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -155,7 +155,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-16b9c70195755c5af8ece0fbef358b10",
+      "id": "trash-8c69dcbb77615b471287ae9488704044",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -174,7 +174,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-11668db203d57ef02f55f2ffaded577b",
+      "id": "trash-7bc9341bca9bbbfef7c47fc8def938f5",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -193,7 +193,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-216984c649a3b2e79f6ac1cd7a65a231",
+      "id": "trash-96e0db9676c70034762cb89fa6e814c2",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -212,7 +212,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-0928e303c8974a8ed53e7d8ee3c54be3",
+      "id": "trash-fde99f2b8e6568ae39abe71ea2ca06b7",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -231,7 +231,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-bf92e8b9654e368af2454a3ab999400c",
+      "id": "trash-3362b8f97ef51370817ffd271caa9945",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -250,7 +250,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-5b2963f6a4182e674b92711abb773422",
+      "id": "trash-d46e24a4680b150fcf04cd4f2f6faa4a",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -269,7 +269,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-f134ca41c7c81da62fea7eb83f5fb035",
+      "id": "trash-ba075ff2850929c1d07af6764b57e19e",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -288,7 +288,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-12920c78d40819067ff801a07df32646",
+      "id": "trash-73b44bae844be7b7791ce77b34ced35d",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -307,7 +307,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-ca2939b035d675e1c55c562516021d34",
+      "id": "trash-7061287fbb49c2fa1c6b28441aac3e65",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -326,7 +326,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-29b17f15d1805fd10eedfb83da7d223e",
+      "id": "trash-171c15331708b890c744e3d38c61f157",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -345,7 +345,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-d3b01e99c5ec4b193e8555b073497e5a",
+      "id": "trash-087aefe1a1a4423c6ca062f9c7c2cc22",
       "title": "Mobile Recycling (Umweltmobil)",
       "originalTitle": "Umweltmobil ()",
       "summary": "Mobile recycling unit (Umweltmobil) visiting Waldmohr.",
@@ -364,7 +364,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-fb5659c11cd0bb38d206c02bebb6abf1",
+      "id": "trash-05228f947798bf3c6abb68e21d40b2be",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -383,7 +383,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-d639dcf5976f5d8ef6bff3b4a32c253c",
+      "id": "trash-0d4dd7e9fab331ca741951ff50705ff8",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -402,7 +402,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-d4687c40fa7b57572b5211b7682d0257",
+      "id": "trash-22677e6b1dd57af9aedb7576e6900db1",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -421,7 +421,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-f0a24fffbc3a54579208c1495d931e35",
+      "id": "trash-854d18e7b0433ab95f4538f688cadcff",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -440,7 +440,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-b2a0ae9758659a58a27b1fd0bddd9c0b",
+      "id": "trash-880b5906dc0b905c1e0605734ba83160",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -459,7 +459,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-abf72bd48be30e173ab7832847c72cc4",
+      "id": "trash-6a24deb1fe8f331a21853497da75d121",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -478,7 +478,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-2daa5e1e62afd672881f8b3be780c64f",
+      "id": "trash-13b1933aa86c8063192b2f538d5911b4",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -497,7 +497,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-d77e529df77707dbcfbd740c269a7414",
+      "id": "trash-f2ec47e976953d05d6d7fe5b8a1d33ee",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -516,7 +516,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-3fcf122fb04bc40ed41df06fbcd454d9",
+      "id": "trash-830212e42b24cdbf6c01e44c70b6578f",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -535,7 +535,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-862b203f9f173d15bc2b760c50f51ea8",
+      "id": "trash-49d5c360508f86f5cfe341f46b748bb6",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -554,7 +554,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-c70cfe6bf4d6d368680d1ddbe2093969",
+      "id": "trash-504fc32b0c4d55b459cc65084b18dd94",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -573,7 +573,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-8f90da8b2cd134ab6a6b3bba40d9a0c9",
+      "id": "trash-c405a84a39dee90f99636433bfb8598d",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -592,7 +592,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-c6005824519414940bf25bbb24ea6e9e",
+      "id": "trash-f77e8238e95a7bcc6ee0e54df6a54e20",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -611,7 +611,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-1952a0531992c8301258f1cf1d3739b1",
+      "id": "trash-c2cec0c70f50784a0fbf5a7fdbfd03f5",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -630,7 +630,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-aa287ae843cd20dbf7c748be062cc2d1",
+      "id": "trash-dcba0133442411c9517012ec7adbc9ab",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -649,7 +649,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-59ff37b1f2e830ec750e7ae5f9c83318",
+      "id": "trash-58eed36d3a31824146204dbcd7912c19",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -668,7 +668,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-8c23e5eff27cbf6829cb2ce47d2151c5",
+      "id": "trash-e0c8d52a7d9a667acf3e1e31e751b705",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -687,7 +687,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-84480ea8ce815e7b4b2e61c8f9718ef2",
+      "id": "trash-1c4ff0a97cd7a0231da0f75a3f12b9af",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -706,7 +706,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-e46f91df46db0e99520c55533f91752f",
+      "id": "trash-6a753c93059f687a282ddfc52935c5b0",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -725,7 +725,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-71d269573dc9c1bd6a91c8059c075e1d",
+      "id": "trash-19515017e92f5534321a255cf8225b13",
       "title": "Mobile Recycling (Umweltmobil)",
       "originalTitle": "Umweltmobil ()",
       "summary": "Mobile recycling unit (Umweltmobil) visiting Waldmohr.",
@@ -744,7 +744,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-2266225f874295c54ed3100a9c13859a",
+      "id": "trash-b7eed932e226b597bb85edb7248b92cd",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -763,7 +763,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-b6b2e8acd0642ce5c9361ee86ba7cca3",
+      "id": "trash-8ed777390d0427074750b810b905f73c",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -782,7 +782,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-e621cd6f614a092aa4c42c76520e3b38",
+      "id": "trash-5841fda3ff51c840ccc7f646b06e177c",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -801,7 +801,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-4b138babcaeb2c066ea9de155cf720fc",
+      "id": "trash-340d7f5d60c138937e871c85442903ba",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -820,7 +820,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-b93dc4a191f6506d4a080ba2d4847dee",
+      "id": "trash-5d53897bd01b7fa07752a093736ad5a2",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -839,7 +839,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-21b3dc84c5c6c8c7f89b406f8a8fdf23",
+      "id": "trash-0866ba5cd1cb22951cbb408beba0cfb5",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -858,7 +858,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-3e17b026b91296c02189385de0a4e092",
+      "id": "trash-caaaa026cb68960eb130941034a5a935",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -877,7 +877,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-7e61beb29c5bf81fca439a901d55a169",
+      "id": "trash-87dc2695cba38d106817b28349b9cbc5",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -896,7 +896,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-bed101904bb4a30296190708597c360a",
+      "id": "trash-3fa7d39f1c9a569fe2fac17590c0d182",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -915,7 +915,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-9ebc8efb446ab7035ca5d68b5c52ca62",
+      "id": "trash-6024c0e2ac8afb0bf5305bdb0185b7c0",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -934,7 +934,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-3df48c1a52d9ac03766af2054c959341",
+      "id": "trash-a0d966548fb1302cc00035c3d9233268",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -953,7 +953,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-3eb58cd99506f44c0802a138e1e95e37",
+      "id": "trash-8e2798fb54bd34c3f94fd2968dd6b1fa",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -972,7 +972,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-3e0e85dee5d5bd081997587506f9c4b4",
+      "id": "trash-9ae91e7205d272b7c615f7bd5a9696d5",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -991,7 +991,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-09a84743f7b53163935113e900cd083f",
+      "id": "trash-e6c11b6efab910781933f215bbbd7a4c",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -1010,7 +1010,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-2d644661ee5deec9b6cc01d7b4f6b25a",
+      "id": "trash-48802fc872157e9d4cf4d205a56aed33",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -1029,7 +1029,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-dcbe21dc0816c3cdb5e17a7a54ee3a2a",
+      "id": "trash-1bda46f2bd8a6653999145950f9ba3fb",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -1048,7 +1048,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-e0b78a51100a6e930745fbca356dd7f9",
+      "id": "trash-3bf1c8d64cd039298a5332537c9b9b74",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -1067,7 +1067,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-1d0d986dedb51e3f8e7038f1d1108b04",
+      "id": "trash-525936c94a16561f1fbb5b37b8f635ac",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -1086,7 +1086,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-a2ec6eb8b5be68960d1ec64ffad7f9d5",
+      "id": "trash-703f664c693edb5488cf5b5ed355a098",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -1105,7 +1105,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-b1116788dd24f5d61de1908c8f2c4d8a",
+      "id": "trash-75af7927ddd7d898f810609085b709df",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -1124,7 +1124,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-27eea228b96268cf3f5d072655a4efca",
+      "id": "trash-afcac4aa246b91c18f49c704f742caed",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -1143,7 +1143,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-cfece5d7d5e7823bc48ec3024a1ec116",
+      "id": "trash-2d60270b6bcdac11bccd1b8098c66d22",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -1162,7 +1162,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-8aabc2987bf8eec1b02f1ec8ab943259",
+      "id": "trash-d9c9e26e72c2a6facc536037f1f51d2b",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -1181,7 +1181,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-e47ed814b089d63b165626543a6478d5",
+      "id": "trash-ffa8a28f4c18a2b28afcb73b1d18c312",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -1200,7 +1200,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-019e3abd4512b8a35a59e7c130d400a3",
+      "id": "trash-5e58c4f5bc809afe42218a9df293b8ae",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -1219,7 +1219,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-46c4cfad0aefb9eebb58744da6d560a3",
+      "id": "trash-dbe05010164845a70a91f5e2191bc5fb",
       "title": "Mobile Recycling (Umweltmobil)",
       "originalTitle": "Umweltmobil ()",
       "summary": "Mobile recycling unit (Umweltmobil) visiting Waldmohr.",
@@ -1238,7 +1238,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-a9817d39e3a269089971c6d1b5e4ba45",
+      "id": "trash-70e2fe9ea060bf5d38386a84daa0ec6f",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -1257,7 +1257,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-98d802650b5bc3f05773a23744353086",
+      "id": "trash-28f0ee6a24a1eb5b17d6eda9856786bd",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -1276,7 +1276,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-4c6ccbbd27daf3d9e1209437d88914f2",
+      "id": "trash-1a028d47defe0a0480055ade1238c7cf",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -1295,7 +1295,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-aa2c0469a6415ad8c753cabb62ac2302",
+      "id": "trash-c73a78f539f78d0b7fcdf23a0f20c76a",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -1314,7 +1314,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-c7e1614093c77091e33ce43bce2f377e",
+      "id": "trash-b19be8b347ae51553069c04f7d2cf8c0",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -1333,7 +1333,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-041aa2c0bc6a69c4ada13df21b603ebf",
+      "id": "trash-28a4854cef624c2cea14ff6d2e2d6558",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -1352,7 +1352,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-e273bdb3e92e83d430d851f31db519fe",
+      "id": "trash-fdfbd0d69742f8f25513e00e5522109e",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -1371,7 +1371,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-87cd4d1fd9ac94468d2a4dc46ba27bd7",
+      "id": "trash-cb83d22f253c04f1093c580169834d88",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -1390,7 +1390,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-d007da7c4ee83a964810240a1223d42c",
+      "id": "trash-65298414469bb290a08d1a2c3d666044",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -1409,7 +1409,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-4950f5f7abd4fb9f9f74485d7eb9355e",
+      "id": "trash-390b1d31b0d277a86a88bc640f64dd91",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -1428,7 +1428,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-99f6850cd97239fd01f72b3ae0237dca",
+      "id": "trash-c43df6e726bdeb3c53ce3f95acb4bed8",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -1447,7 +1447,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-d64dabacad0c996d1b6c3ec9371404cd",
+      "id": "trash-69bc81fb5aecaa11c187989e4687de33",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -1466,7 +1466,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-cac5999e87f7691620d12861eb2d7532",
+      "id": "trash-5764f29f51b14295adea1a794368dd96",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -1485,7 +1485,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-3799cfdd1bd3ce248be64c07701b1ca7",
+      "id": "trash-b5167568a5b992edad8fbf4193a81214",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -1504,7 +1504,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-974b5de982699a6e19db32d81690ac83",
+      "id": "trash-bf05de92f0b5a9b41a80f01f6a946d12",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -1523,7 +1523,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-c051be9e80da84a29b4fb3a7c783e333",
+      "id": "trash-e34d98e801272d87a0607e11c84cae2d",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -1542,7 +1542,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-3282557d84e4733f46480ae30c1068bf",
+      "id": "trash-a32c66cd0a53ce6ce83fbd45eddfacc3",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -1561,7 +1561,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-282c71430432ef2199c886e8a3148c6b",
+      "id": "trash-8502b4709a152cb66ddc1985a4e61c40",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -1580,7 +1580,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-12d6045954bde72979c3cfeb968aa008",
+      "id": "trash-946d727ff23f683339704c8f6213598c",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -1599,7 +1599,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-9a3321de6a5c2c6f3978cf5f9afd7995",
+      "id": "trash-6a375e0dff046be16b67b33006b6fc09",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -1618,7 +1618,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-bbd6ad73970ba969e21875953220cb5d",
+      "id": "trash-77bb905eb44b02fc450a2832ae9925ae",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -1637,7 +1637,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-71d51f98bd104026af87f2eb214cc1c1",
+      "id": "trash-058c34b78925988de20110104f4fba09",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -1656,7 +1656,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-0913aa9d6aa32d81c05dd9a9b193fecd",
+      "id": "trash-db1477c88d2e8e33900b9b82321bb7e9",
       "title": "Mobile Recycling (Umweltmobil)",
       "originalTitle": "Umweltmobil ()",
       "summary": "Mobile recycling unit (Umweltmobil) visiting Waldmohr.",
@@ -1675,7 +1675,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-ab9aba3f111fe146b92f0966b482aa9e",
+      "id": "trash-a787f94b8e1d5d1a5891792abe8bcb36",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -1694,7 +1694,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-b078e8aa5b2e652d736d9f6406e12cf2",
+      "id": "trash-62e17cbf7a45033ab8b6816671e3c3d5",
       "title": "Glass Collection (Weisse Säcke)",
       "originalTitle": "Glas (Weisse Säcke) ()",
       "summary": "Glass collection day (Weisse Säcke).",
@@ -1713,7 +1713,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-bda8d19b51985590f025ba3d49e3aa05",
+      "id": "trash-754932c20e1a939f3dd89570168875b6",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",
@@ -1732,7 +1732,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-acc61edb19bd2f193b38662a65e4a640",
+      "id": "trash-2084f7cea683fbd0e6d0790744fef545",
       "title": "General Waste (Restmüll)",
       "originalTitle": "Restmüll ()",
       "summary": "Restmüll (general waste) collection day. Put the grey bin out the night before.",
@@ -1751,7 +1751,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-7a2998017b7a75d0c6ba3be1d85b630e",
+      "id": "trash-dd6be16c25f9ca54974582375e72a94a",
       "title": "Plastic & Packaging (Gelbe Säcke)",
       "originalTitle": "LVP-Abfälle (Gelbe Säcke) ()",
       "summary": "Yellow bag (Gelbe Säcke) collection day. Put yellow bags out the night before.",
@@ -1770,7 +1770,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-59f95344de9b833b35240e3cb4cf9190",
+      "id": "trash-0aeacf19e0126363e87ad590ad89a4ac",
       "title": "Paper Collection (Blaue Tonne)",
       "originalTitle": "Papier (Blaue Tonne) ()",
       "summary": "Paper and cardboard collection day (Blaue Tonne).",
@@ -1789,7 +1789,7 @@
       "dateConfidence": "confirmed"
     },
     {
-      "id": "trash-f39ea27cb424693989c847fbbb04a4b8",
+      "id": "trash-31c19b33dc4d723e4cfe357c4f4f6bac",
       "title": "Organic Waste (Bioabfall)",
       "originalTitle": "Bioabfall ()",
       "summary": "Bioabfall collection day. Put your organic waste bin out the night before.",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:13:26.641Z",
+  "generatedAt": "2026-12-16T15:59:00.681Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "stl-an-immigration-officer-is-charged-with-murder-for-shooting-alex--5",
+      "id": "stl-boeing-officials-meeting-with-families-of-the-346-people-killed--5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
-      "url": "https://fox2now.com/news/national/ap-immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
-      "publishedAt": "2026-12-16T00:36:52.000Z",
-      "lastChecked": "2026-12-16T01:13:26.636Z"
+      "title": "Boeing officials meeting with families of the 346 people killed in 737 MAX crashes",
+      "url": "https://fox2now.com/news/missouri/boeing-officials-meeting-with-families-of-the-346-people-killed-in-737-max-crashes/",
+      "publishedAt": "2026-12-16T15:00:34.000Z",
+      "lastChecked": "2026-12-16T15:59:00.662Z"
     },
     {
-      "id": "stl-nelly-raising-cane-s-donate-100-bicycles-to-st-louis-elementary--0",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Nelly, Raising Cane's donate 100 bicycles to St. Louis elementary students",
-      "url": "https://fox2now.com/news/missouri/nelly-raising-canes-donate-100-bicycles-to-st-louis-elementary-students/",
-      "publishedAt": "2026-12-15T23:12:25.000Z",
-      "lastChecked": "2026-12-16T01:13:26.636Z"
+      "id": "usa-greetings-from-india-s-himalayan-village-dotted-with-ghost-house-0",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+      "publishedAt": "2026-12-16T13:58:16.000Z",
+      "lastChecked": "2026-12-16T15:59:00.674Z"
     },
     {
-      "id": "stl-kirkwood-weighs-300k-audit-after-15-5m-deficit-4",
+      "id": "stl-rain-and-some-snow-possible-into-thursday-morning-3",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Kirkwood weighs $300K audit after $15.5M deficit",
+      "title": "Rain and some snow possible into Thursday morning",
+      "url": "https://fox2now.com/news/rain-and-some-snow-possible-into-thursday-morning/",
+      "publishedAt": "2026-12-16T13:11:42.000Z",
+      "lastChecked": "2026-12-16T15:59:00.662Z"
+    },
+    {
+      "id": "usa-states-sue-openai-meta-anthropic-and-chinese-ai-giants-over-cata-1",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+      "publishedAt": "2026-12-16T13:00:03.000Z",
+      "lastChecked": "2026-12-16T15:59:00.674Z"
+    },
+    {
+      "id": "stl-mid-america-adventure-announces-attraction-rebranding-ahead-of-2-0",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Mid America Adventure announces attraction rebranding ahead of 2027 season",
+      "url": "https://fox2now.com/news/missouri/mid-america-adventure-announces-major-attraction-changes-ahead-of-2027-season/",
+      "publishedAt": "2026-12-16T12:23:26.000Z",
+      "lastChecked": "2026-12-16T15:59:00.662Z"
+    },
+    {
+      "id": "usa-officer-charged-with-murder-in-death-of-alex-pretti-and-takeaway-2",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+      "publishedAt": "2026-12-16T12:21:39.000Z",
+      "lastChecked": "2026-12-16T15:59:00.674Z"
+    },
+    {
+      "id": "usa-screwed-up-situation-firm-tied-to-lutnick-has-secretive-pentagon-3",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "lastChecked": "2026-12-16T15:59:00.674Z"
+    },
+    {
+      "id": "usa-border-patrol-agent-charged-with-murder-in-killing-of-alex-prett-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+      "publishedAt": "2026-12-16T09:09:36.000Z",
+      "lastChecked": "2026-12-16T15:59:00.674Z"
+    },
+    {
+      "id": "usa-speaker-mike-johnson-delivers-farewell-speech-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Speaker Mike Johnson delivers farewell speech",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
+      "publishedAt": "2026-12-16T09:04:12.000Z",
+      "lastChecked": "2026-12-16T15:59:00.674Z"
+    },
+    {
+      "id": "stl-airbnb-says-it-s-blocking-risky-bookings-are-st-louis-neighborho-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Airbnb says it's blocking risky bookings: Are St. Louis neighborhoods any safer?",
+      "url": "https://fox2now.com/news/missouri/airbnb-says-its-blocking-risky-bookings-are-st-louis-neighborhoods-any-safer/",
+      "publishedAt": "2026-12-16T03:12:42.000Z",
+      "lastChecked": "2026-12-16T15:59:00.662Z"
+    },
+    {
+      "id": "stl-st-louis-doctor-warns-of-rise-in-viral-illnesses-ahead-of-christ-4",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "St. Louis doctor warns of rise in viral illnesses ahead of Christmas",
+      "url": "https://fox2now.com/news/missouri/st-louis-doctor-warns-of-rising-viral-illnesses-before-christmas/",
+      "publishedAt": "2026-12-15T23:38:27.000Z",
+      "lastChecked": "2026-12-16T15:59:00.662Z"
+    },
+    {
+      "id": "stl-kirkwood-weighs-300k-audit-amid-15-6m-deficit-residents-want-dee-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Kirkwood weighs $300K audit amid $15.6M deficit; residents want deeper investigation",
       "url": "https://fox2now.com/news/missouri/kirkwood-weighs-300k-audit-after-15-5m-deficit/",
       "publishedAt": "2026-12-15T23:10:12.000Z",
-      "lastChecked": "2026-12-16T01:13:26.636Z"
-    },
-    {
-      "id": "stl-st-louis-dive-bar-the-heavy-anchor-to-close-after-car-crashes-in-3",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "St. Louis dive bar 'The Heavy Anchor' to close after car crashes into building",
-      "url": "https://fox2now.com/news/missouri/st-louis-dive-bar-the-heavy-anchor-to-close-after-car-crashes-into-building/",
-      "publishedAt": "2026-12-15T22:43:38.000Z",
-      "lastChecked": "2026-12-16T01:13:26.636Z"
-    },
-    {
-      "id": "usa-bbc-lawyers-to-question-trump-under-oath-next-month-in-defamatio-0",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "BBC lawyers to question Trump under oath next month in defamation case",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-      "publishedAt": "2026-12-15T22:37:17.000Z",
-      "lastChecked": "2026-12-16T01:13:26.634Z"
-    },
-    {
-      "id": "usa-tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-tha-1",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-      "publishedAt": "2026-12-15T22:06:56.000Z",
-      "lastChecked": "2026-12-16T01:13:26.634Z"
-    },
-    {
-      "id": "stl-seniors-report-broken-front-door-to-their-apartment-building-as--2",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Seniors report broken front door to their apartment building as city cites 20 violations",
-      "url": "https://fox2now.com/news/fox-files/seniors-report-broken-front-door-to-their-apartment-building-as-city-cites-20-violations/",
-      "publishedAt": "2026-12-15T21:03:25.000Z",
-      "lastChecked": "2026-12-16T01:13:26.636Z"
-    },
-    {
-      "id": "stl-gov-kehoe-declares-state-of-emergency-amid-nationwide-cyberattac-1",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Gov. Kehoe declares state of emergency amid nationwide cyberattacks",
-      "url": "https://fox2now.com/news/missouri/gov-kehoe-declares-state-of-emergency-amid-nationwide-cyberattacks/",
-      "publishedAt": "2026-12-15T19:32:57.000Z",
-      "lastChecked": "2026-12-16T01:13:26.636Z"
-    },
-    {
-      "id": "usa-saddam-hussein-s-interrogator-reveals-intimate-details-about-the-2",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-      "publishedAt": "2026-12-15T19:10:20.000Z",
-      "lastChecked": "2026-12-16T01:13:26.634Z"
-    },
-    {
-      "id": "usa-takeaways-from-the-trump-hosted-g20-summit-3",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Takeaways from the Trump-hosted G20 summit",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-      "publishedAt": "2026-12-15T17:01:00.000Z",
-      "lastChecked": "2026-12-16T01:13:26.634Z"
-    },
-    {
-      "id": "usa-a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-4",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
-      "publishedAt": "2026-12-15T16:53:24.000Z",
-      "lastChecked": "2026-12-16T01:13:26.634Z"
-    },
-    {
-      "id": "usa-rescuers-in-india-race-to-reach-dozens-trapped-underground-after-5",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
-      "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-      "publishedAt": "2026-12-15T13:58:16.000Z",
-      "lastChecked": "2026-12-16T01:13:26.634Z"
+      "lastChecked": "2026-12-16T15:59:00.662Z"
     }
   ]
 }
