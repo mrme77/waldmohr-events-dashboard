@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:59:00.681Z",
+  "generatedAt": "2026-12-17T11:41:57.410Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "stl-boeing-officials-meeting-with-families-of-the-346-people-killed--5",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Boeing officials meeting with families of the 346 people killed in 737 MAX crashes",
-      "url": "https://fox2now.com/news/missouri/boeing-officials-meeting-with-families-of-the-346-people-killed-in-737-max-crashes/",
-      "publishedAt": "2026-12-16T15:00:34.000Z",
-      "lastChecked": "2026-12-16T15:59:00.662Z"
-    },
-    {
-      "id": "usa-greetings-from-india-s-himalayan-village-dotted-with-ghost-house-0",
+      "id": "usa-philippine-senators-find-sara-duterte-guilty-of-having-unexplain-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-      "publishedAt": "2026-12-16T13:58:16.000Z",
-      "lastChecked": "2026-12-16T15:59:00.674Z"
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "publishedAt": "2026-12-17T10:22:33.000Z",
+      "lastChecked": "2026-12-17T11:41:57.087Z"
     },
     {
-      "id": "stl-rain-and-some-snow-possible-into-thursday-morning-3",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Rain and some snow possible into Thursday morning",
-      "url": "https://fox2now.com/news/rain-and-some-snow-possible-into-thursday-morning/",
-      "publishedAt": "2026-12-16T13:11:42.000Z",
-      "lastChecked": "2026-12-16T15:59:00.662Z"
-    },
-    {
-      "id": "usa-states-sue-openai-meta-anthropic-and-chinese-ai-giants-over-cata-1",
+      "id": "usa-walking-soccer-keeps-athletes-on-the-field-into-old-age-1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-      "publishedAt": "2026-12-16T13:00:03.000Z",
-      "lastChecked": "2026-12-16T15:59:00.674Z"
+      "title": "'Walking soccer' keeps athletes on the field into old age",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+      "publishedAt": "2026-12-17T10:06:00.000Z",
+      "lastChecked": "2026-12-17T11:41:57.087Z"
     },
     {
-      "id": "stl-mid-america-adventure-announces-attraction-rebranding-ahead-of-2-0",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Mid America Adventure announces attraction rebranding ahead of 2027 season",
-      "url": "https://fox2now.com/news/missouri/mid-america-adventure-announces-major-attraction-changes-ahead-of-2027-season/",
-      "publishedAt": "2026-12-16T12:23:26.000Z",
-      "lastChecked": "2026-12-16T15:59:00.662Z"
-    },
-    {
-      "id": "usa-officer-charged-with-murder-in-death-of-alex-pretti-and-takeaway-2",
+      "id": "usa-commerce-secretary-howard-lutnick-will-testify-to-senate-amid-nv-2",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-      "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-      "publishedAt": "2026-12-16T12:21:39.000Z",
-      "lastChecked": "2026-12-16T15:59:00.674Z"
+      "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "publishedAt": "2026-12-17T10:00:00.000Z",
+      "lastChecked": "2026-12-17T11:41:57.087Z"
     },
     {
-      "id": "usa-screwed-up-situation-firm-tied-to-lutnick-has-secretive-pentagon-3",
+      "id": "usa-how-the-head-of-the-federal-prison-system-is-trying-to-fix-a-sta-3",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
-      "publishedAt": "2026-12-16T10:00:00.000Z",
-      "lastChecked": "2026-12-16T15:59:00.674Z"
+      "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+      "publishedAt": "2026-12-17T10:00:00.000Z",
+      "lastChecked": "2026-12-17T11:41:57.087Z"
     },
     {
-      "id": "usa-border-patrol-agent-charged-with-murder-in-killing-of-alex-prett-4",
+      "id": "usa-the-china-shock-led-to-mass-layoffs-in-the-2000s-how-can-the-u-s-4",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
-      "publishedAt": "2026-12-16T09:09:36.000Z",
-      "lastChecked": "2026-12-16T15:59:00.674Z"
+      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+      "publishedAt": "2026-12-17T10:00:00.000Z",
+      "lastChecked": "2026-12-17T11:41:57.087Z"
     },
     {
-      "id": "usa-speaker-mike-johnson-delivers-farewell-speech-5",
+      "id": "usa-kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deport-5",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Speaker Mike Johnson delivers farewell speech",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
-      "publishedAt": "2026-12-16T09:04:12.000Z",
-      "lastChecked": "2026-12-16T15:59:00.674Z"
+      "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+      "publishedAt": "2026-12-17T10:00:00.000Z",
+      "lastChecked": "2026-12-17T11:41:57.087Z"
     },
     {
-      "id": "stl-airbnb-says-it-s-blocking-risky-bookings-are-st-louis-neighborho-2",
+      "id": "stl-hours-just-to-pay-a-tax-bill-st-louis-county-residents-frustrate-0",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Airbnb says it's blocking risky bookings: Are St. Louis neighborhoods any safer?",
-      "url": "https://fox2now.com/news/missouri/airbnb-says-its-blocking-risky-bookings-are-st-louis-neighborhoods-any-safer/",
-      "publishedAt": "2026-12-16T03:12:42.000Z",
-      "lastChecked": "2026-12-16T15:59:00.662Z"
+      "title": "Hours just to pay a tax bill? St. Louis County residents frustrated by delays",
+      "url": "https://fox2now.com/news/missouri/hours-just-to-pay-a-tax-bill-st-louis-county-residents-frustrated-by-delays/",
+      "publishedAt": "2026-12-17T03:20:26.000Z",
+      "lastChecked": "2026-12-17T11:41:57.404Z"
     },
     {
-      "id": "stl-st-louis-doctor-warns-of-rise-in-viral-illnesses-ahead-of-christ-4",
+      "id": "stl-police-investigate-shooting-in-moline-acres-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "St. Louis doctor warns of rise in viral illnesses ahead of Christmas",
-      "url": "https://fox2now.com/news/missouri/st-louis-doctor-warns-of-rising-viral-illnesses-before-christmas/",
-      "publishedAt": "2026-12-15T23:38:27.000Z",
-      "lastChecked": "2026-12-16T15:59:00.662Z"
+      "title": "Police investigate shooting in Moline Acres",
+      "url": "https://fox2now.com/news/missouri/police-investigate-shooting-in-moline-acres/",
+      "publishedAt": "2026-12-17T03:17:59.000Z",
+      "lastChecked": "2026-12-17T11:41:57.405Z"
     },
     {
-      "id": "stl-kirkwood-weighs-300k-audit-amid-15-6m-deficit-residents-want-dee-1",
+      "id": "stl-missouri-school-districts-about-to-receive-letter-grades-2",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Kirkwood weighs $300K audit amid $15.6M deficit; residents want deeper investigation",
-      "url": "https://fox2now.com/news/missouri/kirkwood-weighs-300k-audit-after-15-5m-deficit/",
-      "publishedAt": "2026-12-15T23:10:12.000Z",
-      "lastChecked": "2026-12-16T15:59:00.662Z"
+      "title": "Missouri school districts about to receive letter grades",
+      "url": "https://fox2now.com/news/missouri/missouri-school-districts-about-to-receive-letter-grades/",
+      "publishedAt": "2026-12-17T02:42:41.000Z",
+      "lastChecked": "2026-12-17T11:41:57.405Z"
+    },
+    {
+      "id": "stl-man-charged-after-punching-three-creve-coeur-hospital-workers-po-3",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Man charged after punching three Creve Coeur hospital workers: Police",
+      "url": "https://fox2now.com/news/missouri/man-charged-after-punching-three-creve-coeur-hospital-workers-police/",
+      "publishedAt": "2026-12-16T23:42:09.000Z",
+      "lastChecked": "2026-12-17T11:41:57.405Z"
+    },
+    {
+      "id": "stl-a-father-s-tribute-to-his-late-son-is-now-missing-4",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "A father's tribute to his late son is now missing",
+      "url": "https://fox2now.com/news/missouri/a-fathers-tribute-to-his-late-son-is-now-missing/",
+      "publishedAt": "2026-12-16T22:46:48.000Z",
+      "lastChecked": "2026-12-17T11:41:57.405Z"
+    },
+    {
+      "id": "stl-child-dies-after-entering-hvac-room-at-south-st-louis-school-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Child dies after entering HVAC room at south St. Louis school",
+      "url": "https://fox2now.com/news/missouri/child-dies-after-crawling-into-south-st-louis-school-hvac-duct/",
+      "publishedAt": "2026-12-16T15:52:34.000Z",
+      "lastChecked": "2026-12-17T11:41:57.404Z"
     }
   ]
 }
