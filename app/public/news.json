@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:43:39.966Z",
+  "generatedAt": "2026-12-23T12:20:05.143Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "usa-add-bacteria-to-mosquito-eggs-to-stop-viruses-release-the-bugs-t-0",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-      "publishedAt": "2026-12-22T12:20:54.000Z",
-      "lastChecked": "2026-12-22T12:43:39.714Z"
-    },
-    {
-      "id": "usa-119th-congress-comes-to-a-close-and-trump-aims-to-expand-federal-1",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
-      "publishedAt": "2026-12-22T12:16:06.000Z",
-      "lastChecked": "2026-12-22T12:43:39.714Z"
-    },
-    {
-      "id": "stl-warm-and-windy-tuesday-isolated-severe-storm-risk-wednesday-1",
+      "id": "stl-midwest-storm-brings-a-little-bit-of-everything-wednesday-1",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Warm and Windy Tuesday, Isolated Severe Storm Risk Wednesday",
-      "url": "https://fox2now.com/news/weather/warm-and-windy-tuesday-isolated-severe-storm-risk-wednesday/",
-      "publishedAt": "2026-12-22T11:38:16.000Z",
-      "lastChecked": "2026-12-22T12:43:39.958Z"
+      "title": "Midwest storm brings a little bit of everything Wednesday",
+      "url": "https://fox2now.com/news/weather/midwest-storm-brings-a-little-bit-of-everything-wednesday/",
+      "publishedAt": "2026-12-23T12:15:17.000Z",
+      "lastChecked": "2026-12-23T12:20:05.040Z"
     },
     {
-      "id": "usa-ai-made-2026-stranger-than-science-fiction-here-s-why-2027-could-2",
+      "id": "usa-trump-eisenkot-signal-new-approach-to-war-and-what-to-expect-fro-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-      "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-      "publishedAt": "2026-12-22T11:00:00.000Z",
-      "lastChecked": "2026-12-22T12:43:39.714Z"
+      "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+      "publishedAt": "2026-12-23T12:14:37.000Z",
+      "lastChecked": "2026-12-23T12:20:05.137Z"
     },
     {
-      "id": "usa-how-compute-went-from-a-verb-to-the-tech-industry-s-favorite-nou-3",
+      "id": "stl-person-hit-killed-in-east-st-louis-overnight-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Person hit, killed in East St. Louis overnight",
+      "url": "https://fox2now.com/news/illinois/person-hit-killed-in-east-st-louis-overnight/",
+      "publishedAt": "2026-12-23T11:27:30.000Z",
+      "lastChecked": "2026-12-23T12:20:05.040Z"
+    },
+    {
+      "id": "stl-city-opens-10-shelters-during-level-4-code-blue-emergency-5",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "City opens 10 shelters during level 4 code blue emergency",
+      "url": "https://fox2now.com/news/missouri/city-opens-10-shelters-during-level-4-code-blue-emergency/",
+      "publishedAt": "2026-12-23T10:55:04.000Z",
+      "lastChecked": "2026-12-23T12:20:05.040Z"
+    },
+    {
+      "id": "usa-trump-upended-education-in-america-what-can-a-new-congress-do-ab-1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "How 'compute' went from a verb to the tech industry's favorite noun",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
-      "publishedAt": "2026-12-22T11:00:00.000Z",
-      "lastChecked": "2026-12-22T12:43:39.714Z"
+      "title": "Trump upended education in America. What can a new Congress do about it?",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "lastChecked": "2026-12-23T12:20:05.137Z"
     },
     {
-      "id": "usa-2028-s-presidential-swing-states-could-be-larger-after-democrats-4",
+      "id": "usa-before-patients-can-get-psychedelics-the-dea-has-to-relax-its-re-2",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "2028's presidential swing states could be larger after Democrats won big this year",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "lastChecked": "2026-12-22T12:43:39.714Z"
+      "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "lastChecked": "2026-12-23T12:20:05.137Z"
     },
     {
-      "id": "usa-the-legacy-of-the-outgoing-congress-little-legislation-and-wanin-5",
+      "id": "usa-ai-toys-this-christmas-not-so-fast-santa-experts-say-they-re-a-b-3",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "lastChecked": "2026-12-22T12:43:39.714Z"
+      "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "lastChecked": "2026-12-23T12:20:05.137Z"
     },
     {
-      "id": "stl-blues-get-7-different-goalscorers-rally-to-top-panthers-7-5-5",
+      "id": "usa-trump-has-transformed-government-s-oversight-offices-watchdog-gr-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm",
+      "url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "lastChecked": "2026-12-23T12:20:05.137Z"
+    },
+    {
+      "id": "usa-senate-democrats-ask-watchdog-to-probe-the-integrity-of-u-s-stat-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "lastChecked": "2026-12-23T12:20:05.137Z"
+    },
+    {
+      "id": "stl-gus-pretzels-reopens-after-a-car-crashes-into-popular-st-louis-b-0",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Blues get 7 different goalscorers, rally to top Panthers 7-5",
-      "url": "https://fox2now.com/sports/st-louis-blues/blues-get-7-different-goalscorers-rally-to-top-panthers-7-5/",
-      "publishedAt": "2026-12-22T03:33:29.000Z",
-      "lastChecked": "2026-12-22T12:43:39.958Z"
+      "title": "Gus' Pretzels reopens after a car crashes into popular St. Louis business",
+      "url": "https://fox2now.com/news/missouri/gus-pretzels-reopens-after-a-car-crashes-into-popular-st-louis-business/",
+      "publishedAt": "2026-12-23T04:00:20.000Z",
+      "lastChecked": "2026-12-23T12:20:05.040Z"
     },
     {
-      "id": "stl-missouri-conservation-agents-find-remains-of-swan-in-lincoln-cou-3",
+      "id": "stl-st-louis-galleria-shopping-mall-under-contract-to-be-sold-report-4",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Missouri conservation agents find remains of swan in Lincoln County",
-      "url": "https://fox2now.com/news/missouri/missouri-conservation-agents-find-remains-of-swan-in-lincoln-county/",
-      "publishedAt": "2026-12-22T02:56:03.000Z",
-      "lastChecked": "2026-12-22T12:43:39.958Z"
+      "title": "St. Louis Galleria shopping mall 'under contract' to be sold, report says",
+      "url": "https://fox2now.com/news/missouri/st-louis-galleria-shopping-mall-under-contract-to-be-sold-report-says/",
+      "publishedAt": "2026-12-22T23:40:49.000Z",
+      "lastChecked": "2026-12-23T12:20:05.040Z"
     },
     {
-      "id": "stl-st-charles-rethinks-outdoor-music-ban-4",
+      "id": "stl-1990-tennessee-state-prison-escapee-possibly-spotted-in-missouri-3",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "St. Charles rethinks outdoor music ban",
-      "url": "https://fox2now.com/news/missouri/st-charles-rethinks-outdoor-music-ban/",
-      "publishedAt": "2026-12-22T00:28:29.000Z",
-      "lastChecked": "2026-12-22T12:43:39.958Z"
-    },
-    {
-      "id": "stl-bodycam-footage-released-after-police-shoot-business-owner-durin-0",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Bodycam footage released after police shoot business owner during mental health call",
-      "url": "https://fox2now.com/news/missouri/bodycam-footage-released-after-police-shoot-business-owner-during-mental-health-call/",
-      "publishedAt": "2026-12-22T00:10:44.000Z",
-      "lastChecked": "2026-12-22T12:43:39.958Z"
-    },
-    {
-      "id": "stl-mother-6-year-old-son-critically-injured-in-florissant-fire-fami-2",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Mother, 6-year-old son critically injured in Florissant fire; family seeks help",
-      "url": "https://fox2now.com/news/missouri/mother-6-year-old-son-critically-injured-in-florissant-fire-family-seeks-help/",
-      "publishedAt": "2026-12-21T23:25:04.000Z",
-      "lastChecked": "2026-12-22T12:43:39.958Z"
+      "title": "1990 Tennessee State Prison escapee possibly spotted in Missouri",
+      "url": "https://fox2now.com/news/missouri/1990-tennessee-state-prison-escapee-possibly-spotted-in-missouri/",
+      "publishedAt": "2026-12-22T23:11:35.000Z",
+      "lastChecked": "2026-12-23T12:20:05.040Z"
     }
   ]
 }
