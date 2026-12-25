@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:29:16.963Z",
+  "generatedAt": "2026-12-25T12:15:28.218Z",
   "sources": [
     {
       "id": "usa",
@@ -16,64 +16,114 @@
   ],
   "items": [
     {
-      "id": "usa-holiday-travel-faces-major-chaos-and-temporary-ceasefire-begins--0",
+      "id": "usa-how-ai-companies-can-avoid-paying-their-fair-share-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-      "publishedAt": "2026-12-24T11:30:18.000Z",
-      "lastChecked": "2026-12-24T12:29:16.956Z"
+      "title": "How AI companies can avoid paying their fair share",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "lastChecked": "2026-12-25T12:15:28.212Z"
     },
     {
-      "id": "usa-suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-n-1",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-      "publishedAt": "2026-12-24T11:13:06.000Z",
-      "lastChecked": "2026-12-24T12:29:16.956Z"
+      "id": "stl-pickup-truck-crashes-into-home-near-big-bend-road-in-st-louis-co-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Pickup truck crashes into home near Big Bend Road in St. Louis County on Christmas",
+      "url": "https://fox2now.com/news/missouri/pickup-truck-crashes-into-home-near-big-bend-road-in-st-louis-county-on-christmas/",
+      "publishedAt": "2026-12-25T11:35:09.000Z",
+      "lastChecked": "2026-12-25T12:15:28.166Z"
     },
     {
-      "id": "usa-the-night-sky-will-change-dramatically-if-spacex-launches-1-mill-2",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-      "publishedAt": "2026-12-24T10:01:00.000Z",
-      "lastChecked": "2026-12-24T12:29:16.956Z"
+      "id": "stl-illinois-screening-of-avengers-doomsday-interrupted-by-teens-thr-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Illinois screening of 'Avengers: Doomsday' interrupted by teens throwing urine, moviegoers say",
+      "url": "https://fox2now.com/news/illinois/illinois-screening-of-avengers-doomsday-interrupted-by-teens-throwing-urine-moviegoers-say/",
+      "publishedAt": "2026-12-25T11:19:49.000Z",
+      "lastChecked": "2026-12-25T12:15:28.166Z"
     },
     {
-      "id": "usa-remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-fo-3",
+      "id": "usa-trump-says-he-will-sign-a-bill-curbing-china-s-access-to-advance-1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "lastChecked": "2026-12-24T12:29:16.956Z"
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "publishedAt": "2026-12-25T10:56:42.000Z",
+      "lastChecked": "2026-12-25T12:15:28.212Z"
     },
     {
-      "id": "usa-listen-to-npr-s-favorite-student-podcasts-from-fourth-graders-4",
+      "id": "usa-how-love-thy-neighbor-became-a-political-rallying-cry-2",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Listen to NPR's favorite student podcasts from fourth graders",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "lastChecked": "2026-12-24T12:29:16.956Z"
+      "title": "How 'love thy neighbor' became a political rallying cry",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+      "publishedAt": "2026-12-25T10:00:00.000Z",
+      "lastChecked": "2026-12-25T12:15:28.212Z"
     },
     {
-      "id": "usa-ai-threatens-security-online-but-these-secret-cold-war-broadcast-5",
+      "id": "usa-morning-news-brief-3",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "lastChecked": "2026-12-24T12:29:16.956Z"
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+      "publishedAt": "2026-12-25T09:47:36.000Z",
+      "lastChecked": "2026-12-25T12:15:28.212Z"
+    },
+    {
+      "id": "usa-california-encourages-colorado-river-states-to-follow-its-lead-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "California encourages Colorado River states to follow its lead",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+      "publishedAt": "2026-12-25T05:01:00.000Z",
+      "lastChecked": "2026-12-25T12:15:28.212Z"
+    },
+    {
+      "id": "stl-first-responders-celebrate-christmas-while-on-duty-5",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "First responders celebrate Christmas while on duty",
+      "url": "https://fox2now.com/news/first-responders-celebrate-christmas-while-on-duty/",
+      "publishedAt": "2026-12-25T01:35:19.000Z",
+      "lastChecked": "2026-12-25T12:15:28.166Z"
+    },
+    {
+      "id": "stl-community-gives-hope-to-family-seeking-answers-after-deadly-hit--0",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Community gives hope to family seeking answers after deadly hit-and-run",
+      "url": "https://fox2now.com/news/community-gives-hope-to-family-seeking-answers-after-hit-and-run/",
+      "publishedAt": "2026-12-25T00:29:11.000Z",
+      "lastChecked": "2026-12-25T12:15:28.166Z"
+    },
+    {
+      "id": "usa-greetings-from-nairobi-s-machakos-airport-a-hub-for-holiday-trav-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+      "publishedAt": "2026-12-24T21:27:24.000Z",
+      "lastChecked": "2026-12-25T12:15:28.212Z"
+    },
+    {
+      "id": "stl-windy-cold-weather-gives-way-to-christmas-day-warmup-4",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Windy, cold weather gives way to Christmas Day warmup",
+      "url": "https://fox2now.com/news/weather/windy-cold-weather-gives-way-to-christmas-day-warmup/",
+      "publishedAt": "2026-12-24T12:02:54.000Z",
+      "lastChecked": "2026-12-25T12:15:28.166Z"
     },
     {
       "id": "stl-where-is-santa-right-now-follow-along-with-the-norad-santa-track-3",
@@ -83,57 +133,7 @@
       "title": "Where is Santa right now? Follow along with the NORAD Santa Tracker",
       "url": "https://fox2now.com/news/national/where-is-santa-right-now-follow-along-with-the-norad-santa-tracker/",
       "publishedAt": "2026-12-24T01:02:53.000Z",
-      "lastChecked": "2026-12-24T12:29:16.823Z"
-    },
-    {
-      "id": "stl-recent-crashes-on-illinois-route-157-spark-commuter-safety-fears-5",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Recent crashes on Illinois Route 157 spark commuter safety fears",
-      "url": "https://fox2now.com/news/illinois/recent-crashes-on-illinois-route-157-spark-commuter-safety-fears/",
-      "publishedAt": "2026-12-24T00:37:02.000Z",
-      "lastChecked": "2026-12-24T12:29:16.823Z"
-    },
-    {
-      "id": "stl-st-louis-leaders-discuss-jail-releases-after-deaths-0",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "St. Louis leaders discuss jail releases after deaths",
-      "url": "https://fox2now.com/news/missouri/st-louis-leaders-discuss-jail-releases-after-deaths/",
-      "publishedAt": "2026-12-23T23:00:13.000Z",
-      "lastChecked": "2026-12-24T12:29:16.823Z"
-    },
-    {
-      "id": "stl-ameren-addresses-issues-with-some-customers-claiming-150-schnuck-1",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Ameren addresses 'issues' with some customers claiming $150 Schnucks vouchers",
-      "url": "https://fox2now.com/news/missouri/ameren-addresses-issues-with-some-customers-claiming-150-schnucks-vouchers/",
-      "publishedAt": "2026-12-23T19:26:05.000Z",
-      "lastChecked": "2026-12-24T12:29:16.823Z"
-    },
-    {
-      "id": "stl-bjc-extends-contract-with-anthem-s-medicaid-network-4",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "BJC extends contract with Anthem's Medicaid network",
-      "url": "https://fox2now.com/news/missouri/bjc-extends-contract-with-anthems-medicaid-network/",
-      "publishedAt": "2026-12-23T17:13:33.000Z",
-      "lastChecked": "2026-12-24T12:29:16.823Z"
-    },
-    {
-      "id": "stl-delays-at-st-louis-lambert-airport-continue-climbing-wednesday-2",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Delays at St. Louis Lambert Airport continue climbing Wednesday",
-      "url": "https://fox2now.com/news/missouri/delays-climb-wednesday-morning-at-st-louis-lambert-airport/",
-      "publishedAt": "2026-12-23T12:27:37.000Z",
-      "lastChecked": "2026-12-24T12:29:16.823Z"
+      "lastChecked": "2026-12-25T12:15:28.166Z"
     }
   ]
 }
