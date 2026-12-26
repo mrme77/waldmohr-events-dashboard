@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:15:28.218Z",
+  "generatedAt": "2026-12-26T11:41:50.115Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "usa-how-ai-companies-can-avoid-paying-their-fair-share-0",
+      "id": "usa-boko-haram-attack-kills-dozens-of-chadian-soldiers-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "How AI companies can avoid paying their fair share",
-      "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "lastChecked": "2026-12-25T12:15:28.212Z"
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "publishedAt": "2026-12-26T11:32:03.000Z",
+      "lastChecked": "2026-12-26T11:41:50.108Z"
     },
     {
-      "id": "stl-pickup-truck-crashes-into-home-near-big-bend-road-in-st-louis-co-1",
+      "id": "usa-how-one-family-went-from-auto-shop-owners-to-environmental-campa-1",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "How one family went from auto shop owners to environmental campaigners",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "lastChecked": "2026-12-26T11:41:50.108Z"
+    },
+    {
+      "id": "usa-ahead-of-2028-vance-navigates-the-vp-trap-2",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Ahead of 2028, Vance navigates the VP trap",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "lastChecked": "2026-12-26T11:41:50.108Z"
+    },
+    {
+      "id": "usa-russia-hits-kyiv-with-missiles-after-christmas-truce-ends-3",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "publishedAt": "2026-12-26T09:09:57.000Z",
+      "lastChecked": "2026-12-26T11:41:50.108Z"
+    },
+    {
+      "id": "usa-faith-leaders-warn-ai-personhood-would-harm-society-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Faith leaders warn AI personhood would harm society",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+      "publishedAt": "2026-12-25T22:23:20.000Z",
+      "lastChecked": "2026-12-26T11:41:50.108Z"
+    },
+    {
+      "id": "usa-storms-continue-to-disrupt-travel-as-the-holidays-provide-no-bre-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+      "publishedAt": "2026-12-25T18:50:32.000Z",
+      "lastChecked": "2026-12-26T11:41:50.108Z"
+    },
+    {
+      "id": "stl-st-louis-homelessness-rises-as-volunteers-step-up-on-christmas-4",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Pickup truck crashes into home near Big Bend Road in St. Louis County on Christmas",
-      "url": "https://fox2now.com/news/missouri/pickup-truck-crashes-into-home-near-big-bend-road-in-st-louis-county-on-christmas/",
-      "publishedAt": "2026-12-25T11:35:09.000Z",
-      "lastChecked": "2026-12-25T12:15:28.166Z"
+      "title": "St. Louis homelessness rises as volunteers step up on Christmas",
+      "url": "https://fox2now.com/news/missouri/st-louis-homelessness-rises-as-volunteers-step-up-on-christmas/",
+      "publishedAt": "2026-12-25T17:00:14.000Z",
+      "lastChecked": "2026-12-26T11:41:50.050Z"
     },
     {
-      "id": "stl-illinois-screening-of-avengers-doomsday-interrupted-by-teens-thr-2",
+      "id": "stl-local-boy-gets-a-claw-machine-for-christmas-after-climbing-into--0",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Local boy gets a claw machine for Christmas after climbing into one",
+      "url": "https://fox2now.com/news/missouri/local-boy-gets-a-claw-machine-for-christmas-after-climbing-into-one/",
+      "publishedAt": "2026-12-25T16:17:35.000Z",
+      "lastChecked": "2026-12-26T11:41:50.050Z"
+    },
+    {
+      "id": "stl-grandkids-call-dibs-on-grandparent-s-stuff-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Grandkids call 'dibs' on grandparent's stuff",
+      "url": "https://fox2now.com/entertainment-news/grandkids-call-dibs-on-grandparents-stuff/",
+      "publishedAt": "2026-12-25T15:00:54.000Z",
+      "lastChecked": "2026-12-26T11:41:50.050Z"
+    },
+    {
+      "id": "stl-warmer-christmas-day-for-st-louis-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Warmer Christmas Day for St. Louis",
+      "url": "https://fox2now.com/news/weather/warmer-christmas-day-for-st-louis/",
+      "publishedAt": "2026-12-25T13:23:20.000Z",
+      "lastChecked": "2026-12-26T11:41:50.050Z"
+    },
+    {
+      "id": "stl-pickup-truck-crashes-into-home-near-big-bend-road-in-st-louis-co-3",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Pickup truck crashes into home near Big Bend Road in St. Louis County on Christmas Eve",
+      "url": "https://fox2now.com/news/missouri/pickup-truck-crashes-into-home-near-big-bend-road-in-st-louis-county-on-christmas/",
+      "publishedAt": "2026-12-25T11:35:09.000Z",
+      "lastChecked": "2026-12-26T11:41:50.050Z"
+    },
+    {
+      "id": "stl-illinois-screening-of-avengers-doomsday-interrupted-by-teens-thr-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
       "title": "Illinois screening of 'Avengers: Doomsday' interrupted by teens throwing urine, moviegoers say",
       "url": "https://fox2now.com/news/illinois/illinois-screening-of-avengers-doomsday-interrupted-by-teens-throwing-urine-moviegoers-say/",
       "publishedAt": "2026-12-25T11:19:49.000Z",
-      "lastChecked": "2026-12-25T12:15:28.166Z"
-    },
-    {
-      "id": "usa-trump-says-he-will-sign-a-bill-curbing-china-s-access-to-advance-1",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "publishedAt": "2026-12-25T10:56:42.000Z",
-      "lastChecked": "2026-12-25T12:15:28.212Z"
-    },
-    {
-      "id": "usa-how-love-thy-neighbor-became-a-political-rallying-cry-2",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "How 'love thy neighbor' became a political rallying cry",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
-      "publishedAt": "2026-12-25T10:00:00.000Z",
-      "lastChecked": "2026-12-25T12:15:28.212Z"
-    },
-    {
-      "id": "usa-morning-news-brief-3",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Morning news brief",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
-      "publishedAt": "2026-12-25T09:47:36.000Z",
-      "lastChecked": "2026-12-25T12:15:28.212Z"
-    },
-    {
-      "id": "usa-california-encourages-colorado-river-states-to-follow-its-lead-4",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "California encourages Colorado River states to follow its lead",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-      "publishedAt": "2026-12-25T05:01:00.000Z",
-      "lastChecked": "2026-12-25T12:15:28.212Z"
-    },
-    {
-      "id": "stl-first-responders-celebrate-christmas-while-on-duty-5",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "First responders celebrate Christmas while on duty",
-      "url": "https://fox2now.com/news/first-responders-celebrate-christmas-while-on-duty/",
-      "publishedAt": "2026-12-25T01:35:19.000Z",
-      "lastChecked": "2026-12-25T12:15:28.166Z"
-    },
-    {
-      "id": "stl-community-gives-hope-to-family-seeking-answers-after-deadly-hit--0",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Community gives hope to family seeking answers after deadly hit-and-run",
-      "url": "https://fox2now.com/news/community-gives-hope-to-family-seeking-answers-after-hit-and-run/",
-      "publishedAt": "2026-12-25T00:29:11.000Z",
-      "lastChecked": "2026-12-25T12:15:28.166Z"
-    },
-    {
-      "id": "usa-greetings-from-nairobi-s-machakos-airport-a-hub-for-holiday-trav-5",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-      "publishedAt": "2026-12-24T21:27:24.000Z",
-      "lastChecked": "2026-12-25T12:15:28.212Z"
-    },
-    {
-      "id": "stl-windy-cold-weather-gives-way-to-christmas-day-warmup-4",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Windy, cold weather gives way to Christmas Day warmup",
-      "url": "https://fox2now.com/news/weather/windy-cold-weather-gives-way-to-christmas-day-warmup/",
-      "publishedAt": "2026-12-24T12:02:54.000Z",
-      "lastChecked": "2026-12-25T12:15:28.166Z"
-    },
-    {
-      "id": "stl-where-is-santa-right-now-follow-along-with-the-norad-santa-track-3",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Where is Santa right now? Follow along with the NORAD Santa Tracker",
-      "url": "https://fox2now.com/news/national/where-is-santa-right-now-follow-along-with-the-norad-santa-tracker/",
-      "publishedAt": "2026-12-24T01:02:53.000Z",
-      "lastChecked": "2026-12-25T12:15:28.166Z"
+      "lastChecked": "2026-12-26T11:41:50.050Z"
     }
   ]
 }
