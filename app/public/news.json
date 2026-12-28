@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:49:13.928Z",
+  "generatedAt": "2026-12-28T14:19:43.490Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "usa-get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-str-0",
+      "id": "stl-cuba-orders-us-diplomats-out-of-havana-after-early-morning-attac-0",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Cuba orders US diplomats out of Havana after early morning attack",
+      "url": "https://fox2now.com/news/ap-top-headlines/ap-trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/",
+      "publishedAt": "2026-12-28T14:14:02.000Z",
+      "lastChecked": "2026-12-28T14:19:43.485Z"
+    },
+    {
+      "id": "usa-u-s-launched-strike-on-cuba-and-megaspeed-charged-for-alleged-il-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-      "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-      "publishedAt": "2026-12-27T10:01:00.000Z",
-      "lastChecked": "2026-12-27T11:49:13.494Z"
+      "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+      "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+      "publishedAt": "2026-12-28T12:24:34.000Z",
+      "lastChecked": "2026-12-28T14:19:43.178Z"
     },
     {
-      "id": "usa-quiz-it-s-our-good-news-in-global-health-exam-please-no-peeking--1",
+      "id": "stl-quiet-chilly-weather-for-st-louis-while-us-coasts-get-pummeled-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Quiet, chilly weather for St. Louis while US coasts get pummeled",
+      "url": "https://fox2now.com/news/weather/quiet-chilly-weather-for-st-louis-while-u-s-coasts-get-pummeled/",
+      "publishedAt": "2026-12-28T12:08:40.000Z",
+      "lastChecked": "2026-12-28T14:19:43.485Z"
+    },
+    {
+      "id": "usa-singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-c-1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-      "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
-      "publishedAt": "2026-12-27T10:00:00.000Z",
-      "lastChecked": "2026-12-27T11:49:13.494Z"
+      "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+      "publishedAt": "2026-12-28T11:48:20.000Z",
+      "lastChecked": "2026-12-28T14:19:43.178Z"
     },
     {
-      "id": "usa-the-president-is-now-in-charge-of-picking-the-head-of-the-copyri-2",
+      "id": "stl-us-strikes-cuba-what-missouri-sen-eric-schmitt-said-before-the-a-3",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "US strikes Cuba: What Missouri Sen. Eric Schmitt said before the attack",
+      "url": "https://fox2now.com/news/missouri/u-s-strikes-cuba-what-missouri-sen-eric-schmitt-said-before-the-attack/",
+      "publishedAt": "2026-12-28T11:26:59.000Z",
+      "lastChecked": "2026-12-28T14:19:43.485Z"
+    },
+    {
+      "id": "usa-remembering-the-actors-writers-and-artists-we-lost-in-2026-2",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "The president is now in charge of picking the head of the Copyright Office",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-      "publishedAt": "2026-12-27T10:00:00.000Z",
-      "lastChecked": "2026-12-27T11:49:13.494Z"
+      "title": "Remembering the actors, writers and artists we lost in 2026",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "lastChecked": "2026-12-28T14:19:43.178Z"
     },
     {
-      "id": "usa-serbia-votes-in-presidential-election-in-the-wake-of-deadly-fact-3",
+      "id": "usa-how-botched-executions-and-a-firing-squad-defined-the-death-pena-3",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-      "publishedAt": "2026-12-27T07:31:29.000Z",
-      "lastChecked": "2026-12-27T11:49:13.494Z"
+      "title": "How botched executions and a firing squad defined the death penalty in 2026",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "lastChecked": "2026-12-28T14:19:43.178Z"
     },
     {
-      "id": "usa-israeli-protest-against-new-government-turns-violent-as-eisenkot-4",
+      "id": "usa-doctors-describe-their-own-distress-trying-to-treat-immigrant-pa-4",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-      "publishedAt": "2026-12-27T04:25:20.000Z",
-      "lastChecked": "2026-12-27T11:49:13.494Z"
+      "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "lastChecked": "2026-12-28T14:19:43.178Z"
     },
     {
-      "id": "stl-st-louis-catholic-community-remembers-cardinal-justin-rigali-s-l-0",
+      "id": "usa-lost-your-mojo-take-inspiration-from-these-resolute-humans-we-pr-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+      "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "lastChecked": "2026-12-28T14:19:43.178Z"
+    },
+    {
+      "id": "stl-feeling-sick-this-holiday-season-three-viruses-are-circulating-i-4",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Feeling sick this holiday season? Three viruses are circulating in St. Louis",
+      "url": "https://fox2now.com/news/missouri/feeling-sick-this-holiday-season-three-viruses-are-circulating-in-st-louis/",
+      "publishedAt": "2026-12-28T03:28:07.000Z",
+      "lastChecked": "2026-12-28T14:19:43.485Z"
+    },
+    {
+      "id": "stl-photos-crews-rescue-7-year-old-trapped-in-storm-drain-in-sulliva-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "PHOTOS: Crews rescue 7-year-old trapped in storm drain in Sullivan, Missouri",
+      "url": "https://fox2now.com/news/missouri/crews-rescue-7-year-old-trapped-in-missouri-culvert/",
+      "publishedAt": "2026-12-27T23:18:14.000Z",
+      "lastChecked": "2026-12-28T14:19:43.485Z"
+    },
+    {
+      "id": "stl-st-louis-catholic-community-remembers-cardinal-justin-rigali-s-l-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
       "title": "St. Louis Catholic community remembers Cardinal Justin Rigali's life and legacy",
       "url": "https://fox2now.com/news/missouri/st-louis-catholic-community-remembers-cardinal-justin-rigalis-life-and-legacy/",
       "publishedAt": "2026-12-27T03:20:41.000Z",
-      "lastChecked": "2026-12-27T11:49:13.920Z"
-    },
-    {
-      "id": "stl-mizzou-basketball-player-arrested-drove-117-mph-on-i-70-report-s-2",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Mizzou basketball player arrested, drove 117 mph on I-70, report says",
-      "url": "https://fox2now.com/sports/college/mizzou-basketball-player-arrested-drove-117-mph-on-i-70-report-says/",
-      "publishedAt": "2026-12-27T02:56:35.000Z",
-      "lastChecked": "2026-12-27T11:49:13.920Z"
-    },
-    {
-      "id": "stl-missouri-s-minimum-wage-will-not-increase-for-the-first-time-in--3",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Missouri's minimum wage will not increase for the first time in 10 years",
-      "url": "https://fox2now.com/news/missouri/missouris-minimum-wage-will-not-increase-for-the-first-time-in-10-years/",
-      "publishedAt": "2026-12-27T02:08:04.000Z",
-      "lastChecked": "2026-12-27T11:49:13.920Z"
-    },
-    {
-      "id": "usa-nor-easter-could-disrupt-travel-as-millions-head-home-after-chri-5",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Nor'easter could disrupt travel as millions head home after Christmas",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-      "publishedAt": "2026-12-26T23:30:51.000Z",
-      "lastChecked": "2026-12-27T11:49:13.494Z"
-    },
-    {
-      "id": "stl-parking-company-sues-st-louis-based-enterprise-over-8-5m-in-unpa-4",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Parking company sues St. Louis-based Enterprise over $8.5M in unpaid charges",
-      "url": "https://fox2now.com/news/missouri/parking-company-sues-st-louis-based-enterprise-over-8-5m-in-unpaid-charges/",
-      "publishedAt": "2026-12-26T23:20:22.000Z",
-      "lastChecked": "2026-12-27T11:49:13.920Z"
-    },
-    {
-      "id": "stl-merry-christmas-greeting-in-st-louis-sparks-violent-encounter-in-5",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "'Merry Christmas' greeting in St. Louis sparks violent encounter involving golf club, charges say",
-      "url": "https://fox2now.com/news/missouri/merry-christmas-greeting-in-st-louis-sparks-violent-encounter-involving-golf-club-charges-say/",
-      "publishedAt": "2026-12-26T19:10:17.000Z",
-      "lastChecked": "2026-12-27T11:49:13.920Z"
-    },
-    {
-      "id": "stl-former-st-louis-archbishop-cardinal-justin-rigali-dies-at-91-on--1",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Former St. Louis Archbishop Cardinal Justin Rigali dies at 91 on Christmas Day",
-      "url": "https://fox2now.com/news/missouri/former-st-louis-archbishop-cardinal-justin-rigali-dies-at-91-on-christmas-day/",
-      "publishedAt": "2026-12-26T15:21:46.000Z",
-      "lastChecked": "2026-12-27T11:49:13.920Z"
+      "lastChecked": "2026-12-28T14:19:43.485Z"
     }
   ]
 }
