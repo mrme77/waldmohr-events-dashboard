@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:32:59.763Z",
+  "generatedAt": "2026-12-30T12:51:59.823Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "stl-police-investigating-atm-break-in-in-north-st-louis-3",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Police investigating ATM break-in in north St. Louis",
-      "url": "https://fox2now.com/news/missouri/police-investigating-atm-break-in-in-north-st-louis/",
-      "publishedAt": "2026-12-29T13:25:16.000Z",
-      "lastChecked": "2026-12-29T13:32:59.677Z"
-    },
-    {
-      "id": "stl-trump-officials-give-variety-of-reasons-to-justify-cuban-airstri-5",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Trump, officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine",
-      "url": "https://fox2now.com/news/national/ap-trump-officials-give-variety-of-reasons-to-justify-cuban-airstrikes-from-drones-to-monroe-doctrine/",
-      "publishedAt": "2026-12-29T12:47:02.000Z",
-      "lastChecked": "2026-12-29T13:32:59.677Z"
-    },
-    {
-      "id": "stl-pacific-police-chief-resigns-less-than-a-year-after-election-2",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Pacific police chief resigns less than a year after election",
-      "url": "https://fox2now.com/news/missouri/pacific-police-chief-resigns-less-than-a-year-after-election/",
-      "publishedAt": "2026-12-29T12:43:29.000Z",
-      "lastChecked": "2026-12-29T13:32:59.677Z"
-    },
-    {
-      "id": "usa-u-s-strikes-on-cuba-send-ripples-abroad-and-the-science-of-keepi-0",
+      "id": "usa-lawmakers-question-cuba-s-drone-threat-and-trump-s-d-c-projects-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-      "publishedAt": "2026-12-29T12:28:58.000Z",
-      "lastChecked": "2026-12-29T13:32:59.758Z"
+      "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+      "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+      "publishedAt": "2026-12-30T12:46:19.000Z",
+      "lastChecked": "2026-12-30T12:51:59.380Z"
     },
     {
-      "id": "stl-more-than-100-arrested-in-southern-illinois-crime-sweep-4",
+      "id": "usa-trump-promises-a-free-cuba-at-meeting-of-latin-american-allies-1",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+      "publishedAt": "2026-12-30T12:19:32.000Z",
+      "lastChecked": "2026-12-30T12:51:59.380Z"
+    },
+    {
+      "id": "usa-in-2026-filmmaking-turned-to-the-artifice-of-storytelling-2",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "In 2026, filmmaking turned to the artifice of storytelling",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "lastChecked": "2026-12-30T12:51:59.380Z"
+    },
+    {
+      "id": "usa-five-moments-that-defined-the-u-s-cuba-relationship-3",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Five moments that defined the U.S.-Cuba relationship",
+      "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+      "publishedAt": "2026-12-30T10:45:00.000Z",
+      "lastChecked": "2026-12-30T12:51:59.380Z"
+    },
+    {
+      "id": "usa-fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+      "url": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "lastChecked": "2026-12-30T12:51:59.380Z"
+    },
+    {
+      "id": "usa-2026-was-a-roller-coaster-year-for-fuel-prices-what-s-next-for-2-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "lastChecked": "2026-12-30T12:51:59.380Z"
+    },
+    {
+      "id": "stl-five-new-missouri-laws-that-take-effect-on-jan-1-2027-0",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "More than 100 arrested in Southern Illinois crime sweep",
-      "url": "https://fox2now.com/news/more-than-100-arrested-in-southern-illinois-crime-sweep/",
-      "publishedAt": "2026-12-29T12:04:53.000Z",
-      "lastChecked": "2026-12-29T13:32:59.677Z"
+      "title": "Five new Missouri laws that take effect on Jan. 1, 2027",
+      "url": "https://fox2now.com/news/missouri/five-new-missouri-laws-that-take-effect-on-jan-1-2027/",
+      "publishedAt": "2026-12-30T06:00:22.000Z",
+      "lastChecked": "2026-12-30T12:51:59.815Z"
     },
     {
-      "id": "stl-quiet-weather-closes-out-2026-rain-returns-this-weekend-1",
+      "id": "stl-st-louis-bars-prepare-for-new-year-s-eve-as-new-missouri-drunk-d-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "Quiet weather closes out 2026, rain returns this weekend",
-      "url": "https://fox2now.com/news/weather/quiet-weather-closes-out-2026-rain-returns-this-weekend/",
-      "publishedAt": "2026-12-29T11:46:55.000Z",
-      "lastChecked": "2026-12-29T13:32:59.677Z"
+      "title": "St. Louis bars prepare for New Year's Eve as new Missouri drunk driving law takes effect",
+      "url": "https://fox2now.com/news/missouri/st-louis-bars-prepare-for-new-years-eve-as-new-missouri-drunk-driving-law-takes-effect/",
+      "publishedAt": "2026-12-30T03:57:13.000Z",
+      "lastChecked": "2026-12-30T12:51:59.815Z"
     },
     {
-      "id": "usa-u-n-security-council-to-hold-emergency-meeting-on-trump-s-cuba-a-1",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-      "publishedAt": "2026-12-29T11:20:54.000Z",
-      "lastChecked": "2026-12-29T13:32:59.758Z"
-    },
-    {
-      "id": "usa-red-cross-deal-renews-scrutiny-over-trump-s-presidential-library-2",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-      "publishedAt": "2026-12-29T10:00:00.000Z",
-      "lastChecked": "2026-12-29T13:32:59.758Z"
-    },
-    {
-      "id": "usa-in-memoriam-2026-the-musicians-we-lost-3",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "In Memoriam 2026: The Musicians We Lost",
-      "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
-      "publishedAt": "2026-12-29T10:00:00.000Z",
-      "lastChecked": "2026-12-29T13:32:59.758Z"
-    },
-    {
-      "id": "usa-what-the-first-muslim-u-s-senator-will-mean-to-these-american-mu-4",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "What the first Muslim U.S. senator will mean to these American Muslims",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
-      "publishedAt": "2026-12-29T10:00:00.000Z",
-      "lastChecked": "2026-12-29T13:32:59.758Z"
-    },
-    {
-      "id": "usa-china-may-prioritize-relationship-despite-rhetoric-on-u-s-export-5",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
-      "publishedAt": "2026-12-29T10:00:00.000Z",
-      "lastChecked": "2026-12-29T13:32:59.758Z"
-    },
-    {
-      "id": "stl-st-louis-county-cuts-shotspotter-funding-to-save-police-jobs-0",
+      "id": "stl-sam-page-looks-back-as-st-louis-county-faces-challenges-ahead-2",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "St. Louis County cuts ShotSpotter funding to save police jobs",
-      "url": "https://fox2now.com/news/missouri/st-louis-county-cuts-shotspotter-funding-to-save-police-jobs/",
-      "publishedAt": "2026-12-29T03:19:19.000Z",
-      "lastChecked": "2026-12-29T13:32:59.677Z"
+      "title": "Sam Page looks back as St. Louis County faces challenges ahead",
+      "url": "https://fox2now.com/news/missouri/sam-page-looks-back-as-st-louis-county-faces-challenges-ahead/",
+      "publishedAt": "2026-12-30T03:43:25.000Z",
+      "lastChecked": "2026-12-30T12:51:59.815Z"
+    },
+    {
+      "id": "stl-pacific-aldermen-approve-police-chief-s-50k-severance-deal-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Pacific aldermen approve police chief's $50K severance deal",
+      "url": "https://fox2now.com/news/missouri/pacific-aldermen-approve-police-chiefs-50k-severance-deal/",
+      "publishedAt": "2026-12-30T03:12:57.000Z",
+      "lastChecked": "2026-12-30T12:51:59.815Z"
+    },
+    {
+      "id": "stl-st-louis-mother-of-8-killed-in-crash-community-rallies-to-help-f-4",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "St. Louis mother of 8 killed in crash; Community rallies to help family",
+      "url": "https://fox2now.com/news/missouri/st-louis-mother-of-8-killed-in-crash-community-rallies-to-help-family/",
+      "publishedAt": "2026-12-30T00:02:09.000Z",
+      "lastChecked": "2026-12-30T12:51:59.815Z"
+    },
+    {
+      "id": "stl-former-missouri-banker-admits-to-stealing-400k-from-12-customers-3",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Former Missouri banker admits to stealing $400K from 12 customers",
+      "url": "https://fox2now.com/news/missouri/former-missouri-banker-admits-to-stealing-400k-from-12-customers/",
+      "publishedAt": "2026-12-29T21:38:21.000Z",
+      "lastChecked": "2026-12-30T12:51:59.815Z"
     }
   ]
 }
