@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:08:16.808Z",
+  "generatedAt": "2027-01-01T13:40:46.720Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "usa-california-storm-disrupts-new-year-s-plans-and-missed-chances-to-0",
+      "id": "stl-deadly-new-year-s-day-crash-shuts-down-southbound-lanes-of-i-170-3",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Deadly New Year's Day crash shuts down southbound lanes of I-170 Friday morning",
+      "url": "https://fox2now.com/news/missouri/deadly-new-years-day-crash-shuts-down-southbound-lanes-of-i-170-friday-morning/",
+      "publishedAt": "2027-01-01T13:38:44.000Z",
+      "lastChecked": "2027-01-01T13:40:46.707Z"
+    },
+    {
+      "id": "stl-eight-players-ejected-after-missouri-and-baylor-brawl-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Eight players ejected after Missouri and Baylor brawl",
+      "url": "https://fox2now.com/news/eight-players-ejected-after-missouri-and-baylor-brawl/",
+      "publishedAt": "2027-01-01T13:17:05.000Z",
+      "lastChecked": "2027-01-01T13:40:46.707Z"
+    },
+    {
+      "id": "stl-happy-2027-world-rings-in-new-year-with-fireworks-drones-and-hei-5",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Happy 2027: World rings in New Year with fireworks, drones and heightened security",
+      "url": "https://fox2now.com/entertainment-news/happy-2027-world-rings-in-new-year-with-fireworks-drones-and-heightened-security/",
+      "publishedAt": "2027-01-01T13:15:29.000Z",
+      "lastChecked": "2027-01-01T13:40:46.707Z"
+    },
+    {
+      "id": "stl-man-hit-killed-by-car-on-new-year-s-eve-in-troy-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Man hit, killed by car on New Year's Eve in Troy",
+      "url": "https://fox2now.com/news/pedestrian-hit-killed-by-car-on-new-years-eve-in-troy/",
+      "publishedAt": "2027-01-01T13:14:09.000Z",
+      "lastChecked": "2027-01-01T13:40:46.707Z"
+    },
+    {
+      "id": "usa-trump-weighs-new-attacks-on-iran-and-what-the-world-can-expect-f-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-      "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-      "publishedAt": "2026-12-31T12:23:21.000Z",
-      "lastChecked": "2026-12-31T13:08:16.803Z"
+      "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+      "publishedAt": "2027-01-01T12:23:19.000Z",
+      "lastChecked": "2027-01-01T13:40:46.716Z"
     },
     {
-      "id": "usa-india-minister-says-at-least-65-people-have-been-killed-in-an-av-1",
+      "id": "usa-pope-urges-peace-and-salvation-for-world-dominated-by-worship-of-1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-      "publishedAt": "2026-12-31T11:13:35.000Z",
-      "lastChecked": "2026-12-31T13:08:16.803Z"
+      "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+      "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+      "publishedAt": "2027-01-01T11:50:49.000Z",
+      "lastChecked": "2027-01-01T13:40:46.716Z"
     },
     {
-      "id": "usa-jazz-historian-kevin-whitehead-remembers-a-few-musicians-who-die-2",
+      "id": "stl-new-year-starts-mild-and-dry-rain-returns-sunday-night-0",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "New Year starts mild and dry, rain returns Sunday night",
+      "url": "https://fox2now.com/news/new-year-starts-mild-and-dry-rain-returns-sunday-night/",
+      "publishedAt": "2027-01-01T11:43:32.000Z",
+      "lastChecked": "2027-01-01T13:40:46.707Z"
+    },
+    {
+      "id": "usa-planning-commission-advances-trump-projects-in-a-marathon-new-ye-2",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-      "publishedAt": "2026-12-31T10:00:00.000Z",
-      "lastChecked": "2026-12-31T13:08:16.803Z"
+      "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+      "publishedAt": "2027-01-01T09:17:40.000Z",
+      "lastChecked": "2027-01-01T13:40:46.716Z"
     },
     {
-      "id": "usa-4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby-3",
+      "id": "usa-new-year-new-chapter-3",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "4 tiny tweaks to help you get back into an old hobby",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
-      "publishedAt": "2026-12-31T10:00:00.000Z",
-      "lastChecked": "2026-12-31T13:08:16.803Z"
+      "title": "New year, new chapter",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+      "publishedAt": "2027-01-01T09:17:05.000Z",
+      "lastChecked": "2027-01-01T13:40:46.716Z"
     },
     {
-      "id": "usa-russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-mo-4",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-      "publishedAt": "2026-12-31T09:56:52.000Z",
-      "lastChecked": "2026-12-31T13:08:16.803Z"
-    },
-    {
-      "id": "usa-morning-news-brief-5",
+      "id": "usa-morning-news-brief-4",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
       "title": "Morning news brief",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
-      "publishedAt": "2026-12-31T09:48:34.000Z",
-      "lastChecked": "2026-12-31T13:08:16.803Z"
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
+      "publishedAt": "2027-01-01T09:03:42.000Z",
+      "lastChecked": "2027-01-01T13:40:46.716Z"
     },
     {
-      "id": "stl-st-louis-city-expands-trash-collection-2",
+      "id": "usa-california-high-court-rejects-governor-s-request-to-commute-hund-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+      "publishedAt": "2027-01-01T05:22:10.000Z",
+      "lastChecked": "2027-01-01T13:40:46.716Z"
+    },
+    {
+      "id": "stl-4-2-million-mo-millions-jackpot-won-in-florissant-4",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "St. Louis City expands trash collection",
-      "url": "https://fox2now.com/news/missouri/st-louis-city-expands-trash-collection/",
-      "publishedAt": "2026-12-31T04:02:37.000Z",
-      "lastChecked": "2026-12-31T13:08:16.768Z"
-    },
-    {
-      "id": "stl-st-peters-memorial-honors-garry-patrick-seith-1",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "St. Peters memorial honors Garry Patrick Seith",
-      "url": "https://fox2now.com/news/missouri/st-peters-memorial-honors-garry-patrick-seith/",
-      "publishedAt": "2026-12-31T01:45:40.000Z",
-      "lastChecked": "2026-12-31T13:08:16.768Z"
-    },
-    {
-      "id": "stl-police-warn-against-new-year-s-gunfire-fireworks-in-st-louis-3",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Police warn against New Year's gunfire, fireworks in St. Louis",
-      "url": "https://fox2now.com/news/police-warn-against-new-years-gunfire-fireworks-in-st-louis/",
-      "publishedAt": "2026-12-31T00:24:51.000Z",
-      "lastChecked": "2026-12-31T13:08:16.768Z"
-    },
-    {
-      "id": "stl-urban-league-adopts-families-facing-holiday-hardships-5",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Urban League adopts families facing holiday hardships",
-      "url": "https://fox2now.com/news/missouri/urban-league-adopts-families-facing-holiday-hardships/",
-      "publishedAt": "2026-12-30T23:55:51.000Z",
-      "lastChecked": "2026-12-31T13:08:16.768Z"
-    },
-    {
-      "id": "stl-man-stole-plumbing-hvac-and-ac-units-from-apartments-police-4",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Man stole plumbing, HVAC and AC units from apartments: Police",
-      "url": "https://fox2now.com/news/missouri/man-stole-plumping-hvac-and-ac-units-from-apartments-police/",
-      "publishedAt": "2026-12-30T22:46:00.000Z",
-      "lastChecked": "2026-12-31T13:08:16.768Z"
-    },
-    {
-      "id": "stl-vietnam-veteran-and-pet-dead-after-arnold-fire-0",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Vietnam veteran and pet dead after Arnold fire",
-      "url": "https://fox2now.com/news/missouri/one-person-dead-after-house-fire-in-arnold/",
-      "publishedAt": "2026-12-30T17:22:41.000Z",
-      "lastChecked": "2026-12-31T13:08:16.768Z"
+      "title": "$4.2 million 'MO Millions' jackpot won in Florissant",
+      "url": "https://fox2now.com/news/missouri/4-2-million-mo-millions-jackpot-won-in-florissant/",
+      "publishedAt": "2026-12-31T20:02:00.000Z",
+      "lastChecked": "2027-01-01T13:40:46.707Z"
     }
   ]
 }
