@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:40:46.720Z",
+  "generatedAt": "2027-01-02T12:15:26.946Z",
   "sources": [
     {
       "id": "usa",
@@ -16,124 +16,124 @@
   ],
   "items": [
     {
-      "id": "stl-deadly-new-year-s-day-crash-shuts-down-southbound-lanes-of-i-170-3",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Deadly New Year's Day crash shuts down southbound lanes of I-170 Friday morning",
-      "url": "https://fox2now.com/news/missouri/deadly-new-years-day-crash-shuts-down-southbound-lanes-of-i-170-friday-morning/",
-      "publishedAt": "2027-01-01T13:38:44.000Z",
-      "lastChecked": "2027-01-01T13:40:46.707Z"
-    },
-    {
-      "id": "stl-eight-players-ejected-after-missouri-and-baylor-brawl-2",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Eight players ejected after Missouri and Baylor brawl",
-      "url": "https://fox2now.com/news/eight-players-ejected-after-missouri-and-baylor-brawl/",
-      "publishedAt": "2027-01-01T13:17:05.000Z",
-      "lastChecked": "2027-01-01T13:40:46.707Z"
-    },
-    {
-      "id": "stl-happy-2027-world-rings-in-new-year-with-fireworks-drones-and-hei-5",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Happy 2027: World rings in New Year with fireworks, drones and heightened security",
-      "url": "https://fox2now.com/entertainment-news/happy-2027-world-rings-in-new-year-with-fireworks-drones-and-heightened-security/",
-      "publishedAt": "2027-01-01T13:15:29.000Z",
-      "lastChecked": "2027-01-01T13:40:46.707Z"
-    },
-    {
-      "id": "stl-man-hit-killed-by-car-on-new-year-s-eve-in-troy-1",
-      "sourceId": "stl",
-      "sourceLabel": "St. Louis",
-      "sourceName": "FOX 2 News",
-      "title": "Man hit, killed by car on New Year's Eve in Troy",
-      "url": "https://fox2now.com/news/pedestrian-hit-killed-by-car-on-new-years-eve-in-troy/",
-      "publishedAt": "2027-01-01T13:14:09.000Z",
-      "lastChecked": "2027-01-01T13:40:46.707Z"
-    },
-    {
-      "id": "usa-trump-weighs-new-attacks-on-iran-and-what-the-world-can-expect-f-0",
+      "id": "usa-the-fda-says-estrogen-patches-are-available-women-hunting-for-th-0",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-      "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-      "publishedAt": "2027-01-01T12:23:19.000Z",
-      "lastChecked": "2027-01-01T13:40:46.716Z"
+      "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+      "publishedAt": "2027-01-02T10:00:00.000Z",
+      "lastChecked": "2027-01-02T12:15:26.566Z"
     },
     {
-      "id": "usa-pope-urges-peace-and-salvation-for-world-dominated-by-worship-of-1",
+      "id": "usa-what-to-do-if-you-re-having-trouble-getting-your-estrogen-patch-1",
       "sourceId": "usa",
       "sourceLabel": "USA",
       "sourceName": "NPR News",
-      "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-      "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-      "publishedAt": "2027-01-01T11:50:49.000Z",
-      "lastChecked": "2027-01-01T13:40:46.716Z"
+      "title": "What to do if you're having trouble getting your estrogen patch",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+      "publishedAt": "2027-01-02T10:00:00.000Z",
+      "lastChecked": "2027-01-02T12:15:26.566Z"
     },
     {
-      "id": "stl-new-year-starts-mild-and-dry-rain-returns-sunday-night-0",
+      "id": "stl-us-and-israel-launch-joint-campaign-against-iran-as-unpopular-wa-0",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "New Year starts mild and dry, rain returns Sunday night",
-      "url": "https://fox2now.com/news/new-year-starts-mild-and-dry-rain-returns-sunday-night/",
-      "publishedAt": "2027-01-01T11:43:32.000Z",
-      "lastChecked": "2027-01-01T13:40:46.707Z"
+      "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+      "url": "https://fox2now.com/news/politics/ap-politics/ap-iranian-state-media-reports-explosions-in-tehran-and-mashhad-as-us-iran-tensions-ratchet-up/",
+      "publishedAt": "2027-01-02T04:44:15.000Z",
+      "lastChecked": "2027-01-02T12:15:26.940Z"
     },
     {
-      "id": "usa-planning-commission-advances-trump-projects-in-a-marathon-new-ye-2",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-      "publishedAt": "2027-01-01T09:17:40.000Z",
-      "lastChecked": "2027-01-01T13:40:46.716Z"
-    },
-    {
-      "id": "usa-new-year-new-chapter-3",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "New year, new chapter",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-      "publishedAt": "2027-01-01T09:17:05.000Z",
-      "lastChecked": "2027-01-01T13:40:46.716Z"
-    },
-    {
-      "id": "usa-morning-news-brief-4",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "Morning news brief",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
-      "publishedAt": "2027-01-01T09:03:42.000Z",
-      "lastChecked": "2027-01-01T13:40:46.716Z"
-    },
-    {
-      "id": "usa-california-high-court-rejects-governor-s-request-to-commute-hund-5",
-      "sourceId": "usa",
-      "sourceLabel": "USA",
-      "sourceName": "NPR News",
-      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-      "publishedAt": "2027-01-01T05:22:10.000Z",
-      "lastChecked": "2027-01-01T13:40:46.716Z"
-    },
-    {
-      "id": "stl-4-2-million-mo-millions-jackpot-won-in-florissant-4",
+      "id": "stl-family-wakes-to-cars-engulfed-in-flames-in-east-st-louis-5",
       "sourceId": "stl",
       "sourceLabel": "St. Louis",
       "sourceName": "FOX 2 News",
-      "title": "$4.2 million 'MO Millions' jackpot won in Florissant",
-      "url": "https://fox2now.com/news/missouri/4-2-million-mo-millions-jackpot-won-in-florissant/",
-      "publishedAt": "2026-12-31T20:02:00.000Z",
-      "lastChecked": "2027-01-01T13:40:46.707Z"
+      "title": "Family wakes to cars engulfed in flames in East St. Louis",
+      "url": "https://fox2now.com/news/illinois/family-wakes-to-cars-engulfed-in-flames-in-east-st-louis/",
+      "publishedAt": "2027-01-02T03:39:00.000Z",
+      "lastChecked": "2027-01-02T12:15:26.940Z"
+    },
+    {
+      "id": "usa-cuba-shows-strike-damage-as-u-s-intelligence-offers-cautious-ass-2",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+      "publishedAt": "2027-01-02T03:38:24.000Z",
+      "lastChecked": "2027-01-02T12:15:26.566Z"
+    },
+    {
+      "id": "stl-st-louis-homicides-hit-lowest-level-in-more-than-two-decades-but-3",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "St. Louis homicides hit lowest level in more than two decades, but advocates say work remains",
+      "url": "https://fox2now.com/news/missouri/st-louis-homicides-hit-lowest-level-in-more-than-two-decades-but-advocates-say-work-remains/",
+      "publishedAt": "2027-01-02T03:09:28.000Z",
+      "lastChecked": "2027-01-02T12:15:26.940Z"
+    },
+    {
+      "id": "stl-list-concerts-coming-to-st-louis-in-2027-2",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "LIST: Concerts coming to St. Louis in 2027",
+      "url": "https://fox2now.com/news/missouri/list-concerts-coming-to-st-louis-in-2027/",
+      "publishedAt": "2027-01-02T02:25:14.000Z",
+      "lastChecked": "2027-01-02T12:15:26.940Z"
+    },
+    {
+      "id": "usa-rose-bowl-game-postponed-as-severe-weather-pummels-southern-cali-3",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+      "publishedAt": "2027-01-02T01:13:46.000Z",
+      "lastChecked": "2027-01-02T12:15:26.566Z"
+    },
+    {
+      "id": "stl-multiple-people-seriously-injured-in-explosion-at-dixon-missouri-4",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Multiple people seriously injured in explosion at Dixon, Missouri home",
+      "url": "https://fox2now.com/news/missouri/emergency-crews-respond-to-reported-explosion-in-dixon-missouri/",
+      "publishedAt": "2027-01-02T00:34:03.000Z",
+      "lastChecked": "2027-01-02T12:15:26.940Z"
+    },
+    {
+      "id": "stl-ferguson-grandmother-shot-inside-her-home-on-new-year-s-eve-1",
+      "sourceId": "stl",
+      "sourceLabel": "St. Louis",
+      "sourceName": "FOX 2 News",
+      "title": "Ferguson grandmother shot inside her home on New Year's Eve",
+      "url": "https://fox2now.com/news/missouri/ferguson-grandmother-shot-inside-her-home-on-new-years-eve/",
+      "publishedAt": "2027-01-02T00:20:25.000Z",
+      "lastChecked": "2027-01-02T12:15:26.940Z"
+    },
+    {
+      "id": "usa-the-u-s-and-israel-have-launched-new-strikes-against-iran-4",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "publishedAt": "2027-01-01T23:48:46.000Z",
+      "lastChecked": "2027-01-02T12:15:26.566Z"
+    },
+    {
+      "id": "usa-new-year-s-storm-batters-california-with-more-drenching-rains-an-5",
+      "sourceId": "usa",
+      "sourceLabel": "USA",
+      "sourceName": "NPR News",
+      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+      "publishedAt": "2027-01-01T17:24:12.000Z",
+      "lastChecked": "2027-01-02T12:15:26.566Z"
     }
   ]
 }
